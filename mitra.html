@@ -1,0 +1,1105 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Daftar Mitra Samira Travel</title>
+<meta name="description" content="Daftar Mitra Resmi Samira Travel: modal sekali Rp1,55 juta, 9 starter kit fisik, bimbingan penuh, dan 3 pilihan pembayaran untuk jamaah.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: dark navy travel template. Hero = blurred photo ground with tilted photo cards and a wave edge;
+   centered section heads with a yellow rule, icon columns for strengths, pill tabs for packages. */
+:root{
+  --font-display:'Bricolage Grotesque','Plus Jakarta Sans',system-ui,sans-serif;
+  --font-body:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --font-ar:'Amiri','Traditional Arabic','Times New Roman',serif;
+  --bg:#08193A; --header:#061431; --surface:#0D2352; --surface-2:#14316E; --ink:#FFFFFF; --muted:#A8BBDB; --line:rgba(140,176,240,.24);
+  --brand:#FDB515; --brand-strong:#FFC945; --on-brand:#1B1400; --tosca:#4EC5DC;
+  --gold:#FDB515; --gold-soft:#FDB515;
+  --deep:#061431; --deep-2:#0B2350; --on-deep:#FFFFFF; --on-deep-muted:#B4C5E2; --deep-line:rgba(255,255,255,.16);
+  --wa:#0F7F43;
+  --warn-bg:rgba(253,181,21,.10); --warn-ink:#FFE3A3; --warn-line:rgba(253,181,21,.45);
+  --radius:18px;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 18px 40px -22px rgba(0,0,0,.8);
+  color-scheme:dark;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 var(--font-body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--header)}
+img,video,svg{max-width:100%}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0}
+ul{padding:0;list-style:none}
+a{color:var(--brand-strong)}
+section[id],header[id]{scroll-margin-top:76px}
+:focus-visible{outline:3px solid var(--tosca);outline-offset:3px;border-radius:6px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+.ic{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{width:100%;max-width:1180px;margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:46px;padding:0 22px;border-radius:999px;border:1.5px solid transparent;font:600 .95rem/1 var(--font-body);text-decoration:none;cursor:pointer;transition:background .18s,border-color .18s,transform .18s;white-space:nowrap}
+.btn:active{transform:translateY(1px)}
+.btn .ic{font-size:1.1rem}
+.btn-primary{background:var(--brand);color:var(--on-brand)}
+.btn-primary:hover{background:var(--brand-strong)}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-wa:hover{filter:brightness(1.1)}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-strong)}
+.btn-sm{min-height:38px;padding:0 16px;font-size:.88rem}
+
+/* Header */
+.site-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--header);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:20px;min-height:68px}
+.brand{display:flex;align-items:center;flex:none}
+.brand img{height:40px;width:auto;display:block}
+.main-nav{margin-left:auto;display:flex;align-items:center;gap:2px}
+.main-nav a{padding:9px 13px;border-radius:10px;color:var(--ink);text-decoration:none;font-weight:600;font-size:.93rem}
+.main-nav a:hover{background:var(--surface-2)}
+.bar .btn{flex:none}
+.menu-btn{display:none;margin-left:auto;width:44px;height:44px;border-radius:12px;border:1.5px solid var(--line);background:transparent;color:var(--ink);align-items:center;justify-content:center;cursor:pointer}
+.menu-btn .ic{font-size:1.3rem}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;color:var(--ink);padding-block:64px 170px;background:var(--deep)}
+.hero::before{content:"";position:absolute;inset:-200px -40px -40px;background:url(assets/poster.jpg) center 28%/cover no-repeat;filter:blur(20px) saturate(1.15);opacity:.6;transform:translate3d(0,var(--py,0px),0);will-change:transform}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,20,49,.94) 0%,rgba(6,20,49,.62) 52%,rgba(6,20,49,.3) 100%),linear-gradient(180deg,rgba(6,20,49,.25) 0%,rgba(6,20,49,.1) 60%,rgba(8,25,58,.5) 100%)}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:40px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font:700 .78rem/1.2 var(--font-body);letter-spacing:.15em;text-transform:uppercase;color:var(--gold-soft)}
+.eyebrow::before{content:"";width:28px;height:2px;background:currentColor}
+.hero h1{font-family:var(--font-display);font-weight:800;font-size:clamp(2.6rem,6vw,4.8rem);line-height:1.02;letter-spacing:-.025em;margin:18px 0 22px;text-wrap:balance}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.lead{font-size:1.1rem;color:var(--on-deep-muted);max-width:52ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero .btn-ghost{color:#fff;border-color:rgba(255,255,255,.42)}
+.hero .btn-ghost:hover{border-color:#fff;color:#fff}
+.trust{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:40px;padding-top:26px;border-top:1px solid var(--deep-line);max-width:580px}
+.trust li{display:flex;flex-direction:column;gap:8px;padding:0 18px;border-left:1px solid var(--deep-line)}
+.trust li:first-child{padding-left:0;border-left:0}
+.trust .ic{color:var(--brand);font-size:1.7rem}
+.trust b{display:block;font:700 .95rem/1.3 var(--font-body)}
+.trust span{display:block;font-size:.82rem;line-height:1.4;color:var(--on-deep-muted)}
+
+/* Hero video: paling atas, penuh sampai tepi */
+.hero-top{padding-block:0 150px}
+.hero-top::before,.hero-top::after{display:none}
+.hero-media{position:relative;width:100%;aspect-ratio:16/9;max-height:calc(100svh - 68px);min-height:230px;background:#050f26;overflow:hidden}
+.hero-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.hero-media::after{content:"";position:absolute;inset:auto 0 0;height:22%;background:linear-gradient(to top,var(--deep),transparent);pointer-events:none}
+.hero-media .sound{left:auto;top:auto;right:max(16px,env(safe-area-inset-right,0px));bottom:26px}
+.hero-top .hero-grid{grid-template-columns:minmax(0,860px);justify-content:center;padding-top:30px;text-align:center}
+.hero-top h1{font-size:clamp(2.3rem,5vw,4.1rem);margin-block:16px 18px}
+.hero-top .lead{margin-inline:auto}
+.hero-top .hero-cta{justify-content:center}
+.hero-top .eyebrow::after{content:"";width:28px;height:2px;background:currentColor}
+.hero-top .trust{margin-inline:auto;text-align:left;max-width:640px}
+.cluster{position:relative;justify-self:center;width:100%;max-width:340px}
+.video-card{position:relative;width:100%;aspect-ratio:290/470;border-radius:22px;border:6px solid #fff;overflow:hidden;background:var(--deep-2);box-shadow:0 28px 50px -18px rgba(0,0,0,.7)}
+.video-card video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.video-card::after{content:"";position:absolute;inset:auto 0 0;height:44%;background:linear-gradient(to top,rgba(3,12,30,.9),transparent);pointer-events:none}
+.arch-cap{position:absolute;left:16px;right:16px;bottom:14px;z-index:2}
+.arch-cap .ar{font:400 1.45rem/1.5 var(--font-ar);color:var(--gold-soft);direction:rtl;text-align:left}
+.arch-cap p{font-size:.76rem;line-height:1.4;color:#e1ebfa}
+.sound{position:absolute;left:12px;top:12px;z-index:3;width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.5);background:rgba(3,12,30,.55);color:#fff;display:grid;place-items:center;cursor:pointer;backdrop-filter:blur(6px)}
+.sound .ic{font-size:1.1rem}
+.float{position:absolute;display:block;height:auto;filter:drop-shadow(0 16px 26px rgba(0,0,0,.5))}
+.float.p2{right:0;top:0;width:250px;transform:rotate(5deg)}
+.float.p3{right:16px;bottom:10px;width:270px;transform:rotate(-4deg)}
+.wave{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:96px;z-index:1;display:block}
+.wave path{fill:var(--bg)}
+
+/* Search */
+.search{position:relative;z-index:2;margin-top:-92px;padding-bottom:64px}
+.search-card{background:var(--surface);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow);padding:22px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:14px;align-items:end}
+.search-title{grid-column:1/-1;display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.search-title h2{font:700 1.15rem/1.3 var(--font-display)}
+.search-title p{font-size:.88rem;color:var(--muted)}
+.field{min-width:0}
+.field label{display:block;margin-bottom:6px;font:700 .72rem/1.2 var(--font-body);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.field select,.field input,.field textarea{width:100%;min-height:50px;padding:11px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:500 1rem var(--font-body)}
+.field textarea{resize:vertical;min-height:96px}
+.field select:disabled{opacity:.55}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--tosca) 35%,transparent)}
+.search-card .btn{min-height:50px}
+
+/* Sections */
+.section{position:relative;overflow-x:clip;padding-block:96px}
+.section-head{max-width:780px;margin:0 auto 48px;text-align:center;display:grid;gap:14px;justify-items:center}
+.section-head .kicker{font:700 .78rem/1.2 var(--font-body);letter-spacing:.15em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:12px}
+h2.title{position:relative;padding-bottom:20px;font-family:var(--font-display);font-weight:800;font-size:clamp(1.9rem,4vw,3rem);line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
+h2.title::after{content:"";position:absolute;left:0;bottom:0;width:56px;height:4px;border-radius:4px;background:var(--brand)}
+.section-head h2.title::after{left:50%;transform:translateX(-50%)}
+.section-head p.sub{color:var(--muted);max-width:56ch;margin-inline:auto}
+h3.sub-title{font-family:var(--font-display);font-weight:700;font-size:1.35rem;line-height:1.2;letter-spacing:-.01em}
+
+/* Tabs */
+.tabs{display:flex;width:fit-content;max-width:100%;margin:0 auto 36px;padding:5px;gap:4px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.03)}
+.tab{border:0;background:transparent;color:var(--muted);padding:12px 28px;border-radius:999px;font:600 .95rem/1 var(--font-body);cursor:pointer;white-space:nowrap}
+.tab:hover{color:#fff}
+.tab[aria-selected="true"]{background:var(--brand);color:var(--on-brand)}
+
+.results-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 20px;margin-bottom:20px}
+.results-bar p{color:var(--muted);font-size:.95rem}
+.results-bar strong{color:var(--ink)}
+.link-btn{background:none;border:0;padding:4px 2px;color:var(--brand-strong);font:600 .92rem var(--font-body);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+
+/* Package card (ticket) */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px}
+.pkg{display:flex;flex-direction:column;gap:22px;padding:26px 24px 24px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);transition:transform .2s,box-shadow .2s}
+.pkg:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.pkg-route{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.02rem}
+.pkg-route .ic{color:var(--brand);font-size:1.2rem}
+.pkg-route span.to{color:var(--muted);font-weight:600}
+.pkg-days{font-family:var(--font-display);font-weight:800;font-size:4rem;line-height:.9;letter-spacing:-.04em;margin-top:10px}
+.pkg-days small{font:600 1rem/1 var(--font-body);color:var(--muted);letter-spacing:0;margin-left:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{padding:5px 11px;border-radius:999px;background:var(--surface-2);color:var(--ink);font:600 .78rem/1.2 var(--font-body)}
+.pkg-bottom{position:relative;margin:auto -24px 0;padding:22px 24px 0;border-top:2px dashed var(--line)}
+.pkg-bottom::before,.pkg-bottom::after{content:"";position:absolute;top:-11px;width:20px;height:20px;border-radius:50%;background:var(--bg)}
+.pkg-bottom::before{left:-11px}
+.pkg-bottom::after{right:-11px}
+.price{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.price b{color:var(--brand);font-family:var(--font-display);font-weight:800;font-size:1.75rem;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.price span{color:var(--muted);font-size:.9rem}
+.pkg-actions{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+.pkg-actions .btn-primary{flex:1 1 auto}
+.empty{padding:40px 24px;text-align:center;border:1.5px dashed var(--line);border-radius:var(--radius);color:var(--muted);display:grid;gap:14px;justify-items:center}
+.empty strong{color:var(--ink);font-size:1.1rem}
+
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:40px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px;min-width:0}
+.panel h3{font:700 1.1rem/1.3 var(--font-display);margin-bottom:16px}
+.ticks{display:grid;gap:11px}
+.ticks li{display:grid;grid-template-columns:20px minmax(0,1fr);gap:10px;font-size:.96rem}
+.ticks .ic{font-size:1.1rem;margin-top:3px;color:var(--brand)}
+.ticks.out .ic{color:var(--muted)}
+.ticks.dot .ic{color:var(--gold)}
+.banner-fig{margin-top:40px;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:var(--surface)}
+.banner-fig img{display:block;width:100%;height:auto}
+.banner-fig figcaption{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between;padding:16px 22px;font-size:.95rem;color:var(--muted)}
+.banner-fig figcaption strong{color:var(--ink)}
+
+/* Haji Khusus */
+.haji{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:20px;align-items:start}
+.haji-hero{position:relative;overflow:hidden;color:var(--on-deep);border-radius:var(--radius);padding:34px 30px;background:linear-gradient(165deg,var(--deep),var(--deep-2))}
+.haji-hero::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.06) 0 1px,transparent 1px 40px),repeating-linear-gradient(-45deg,rgba(255,255,255,.06) 0 1px,transparent 1px 40px);-webkit-mask-image:linear-gradient(200deg,#000,transparent 70%);mask-image:linear-gradient(200deg,#000,transparent 70%)}
+.haji-hero>*{position:relative}
+.haji-hero .tag{display:inline-block;padding:6px 12px;border-radius:999px;border:1px solid var(--gold-soft);color:var(--gold-soft);font:700 .74rem/1 var(--font-body);letter-spacing:.1em;text-transform:uppercase}
+.haji-hero h3{font:800 2.2rem/1.05 var(--font-display);letter-spacing:-.02em;margin:18px 0 8px}
+.haji-hero .big{font:800 3.6rem/1 var(--font-display);letter-spacing:-.04em;margin-top:22px}
+.haji-hero .big small{font:600 1rem var(--font-body);color:var(--on-deep-muted);letter-spacing:0;margin-left:8px}
+.haji-facts{display:grid;gap:0;margin-top:24px;border-top:1px solid var(--deep-line)}
+.haji-facts div{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--deep-line);font-size:.95rem}
+.haji-facts dt{color:var(--on-deep-muted)}
+.haji-facts dd{font-weight:700;text-align:right}
+.haji-hero .hero-cta{margin-top:26px}
+.haji-hero .btn-ghost{color:var(--on-deep);border-color:rgba(255,255,255,.38)}
+.haji-stack{display:grid;gap:20px;min-width:0}
+.two-col-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px 22px}
+
+/* Keunggulan */
+/* Video YouTube dalam bingkai islami */
+.vid-block{margin-top:84px;display:grid;justify-items:center;gap:24px}
+.vid-intro{text-align:center;display:grid;gap:8px;justify-items:center}
+.vid-intro h3{font:800 clamp(1.4rem,3vw,2rem)/1.2 var(--font-display);letter-spacing:-.02em;text-wrap:balance}
+.vid-intro p{color:var(--muted)}
+.vid-intro .kicker{color:var(--brand);font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem}
+.vid-frame{position:relative;width:100%;max-width:900px;margin:8px 0 6px}
+.if-screen{position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:radial-gradient(80% 80% at 50% 40%,var(--surface-2),#050f26);box-shadow:0 30px 60px -26px rgba(0,0,0,.7)}
+.if-screen iframe,.yt-thumb{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.yt-thumb{object-fit:cover;opacity:.8}
+.yt-play{position:absolute;inset:0;width:100%;display:grid;place-content:center;justify-items:center;gap:12px;background:linear-gradient(to top,rgba(5,15,38,.7),rgba(5,15,38,.15));border:0;color:#fff;cursor:pointer;font:inherit}
+.yt-play .pb{width:78px;height:78px;border-radius:50%;background:var(--brand);color:#0A1B3F;display:grid;place-items:center;box-shadow:0 0 0 10px rgba(253,181,21,.25),0 14px 30px rgba(0,0,0,.45);transition:transform .3s cubic-bezier(.3,1.5,.5,1)}
+.yt-play .pb svg{margin-left:4px}
+.yt-play:hover .pb{transform:scale(1.1)}
+.yt-play .pl{font-weight:700;letter-spacing:.04em;text-shadow:0 2px 10px rgba(0,0,0,.7)}
+.yt-play:focus-visible{outline:3px solid var(--brand);outline-offset:-6px}
+.yt-link{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--brand-ink,var(--ink));text-decoration:underline;text-underline-offset:4px}
+.band{background:var(--surface);border-block:1px solid var(--line)}
+.why-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.why-item{display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;padding:6px 26px;border-left:1px solid var(--line)}
+.why-item:first-child{border-left:0}
+.why-icon{width:68px;height:68px;border-radius:50%;border:1.5px solid var(--brand);color:var(--brand);display:grid;place-items:center}
+.why-icon .ic{font-size:1.7rem}
+.why-item h3{font:700 1.15rem/1.3 var(--font-display)}
+.why-item p{color:var(--muted);font-size:.95rem}
+
+/* Awards */
+.awards{background:linear-gradient(180deg,var(--deep),var(--deep-2));color:var(--on-deep);position:relative;overflow:hidden}
+.awards::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.04) 0 1px,transparent 1px 44px),repeating-linear-gradient(-45deg,rgba(255,255,255,.04) 0 1px,transparent 1px 44px)}
+.awards .wrap{position:relative}
+.awards .kicker{color:var(--gold-soft)}
+.awards .section-head p.sub{color:var(--on-deep-muted)}
+/* Milestone penghargaan */
+.ms-track{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-bottom:26px}
+.ms-line{position:absolute;left:10%;right:10%;top:15px;height:3px;border-radius:3px;background:rgba(255,255,255,.14)}
+.ms-line i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:3px;background:linear-gradient(90deg,var(--brand),var(--tosca));transition:width .7s cubic-bezier(.2,.7,.2,1)}
+.ms-btn{position:relative;display:flex;flex-direction:column;align-items:center;gap:10px;background:none;border:0;color:var(--on-deep-muted);cursor:pointer;font:inherit;padding:0 4px}
+.ms-btn .node{width:34px;height:34px;border-radius:50%;background:var(--deep);border:3px solid rgba(255,255,255,.28);display:grid;place-items:center;transition:background .35s,border-color .35s,transform .45s cubic-bezier(.3,1.6,.5,1),box-shadow .35s}
+.ms-btn .node::after{content:"";width:10px;height:10px;border-radius:50%;background:transparent;transition:background .3s}
+.ms-btn b{font:800 1.15rem/1 var(--font-display);letter-spacing:-.01em;transition:color .3s,transform .3s}
+.ms-btn.done .node{border-color:var(--brand)}
+.ms-btn.done .node::after{background:var(--brand)}
+.ms-btn[aria-selected="true"] .node{background:var(--brand);border-color:var(--brand);transform:scale(1.25);box-shadow:0 0 0 7px rgba(253,181,21,.22)}
+.ms-btn[aria-selected="true"] .node::after{background:var(--deep)}
+.ms-btn[aria-selected="true"] b{color:var(--brand);transform:scale(1.12)}
+.ms-btn:hover b{color:#fff}
+.ms-btn:focus-visible{outline:2px solid var(--brand);outline-offset:4px;border-radius:12px}
+.ms-stage{display:flex;gap:14px;height:480px}
+.ms-card{position:relative;display:flex;flex-direction:column;min-width:0;overflow:hidden;border-radius:22px;background:rgba(255,255,255,.04);cursor:pointer;flex:0 0 128px;transition:flex .7s cubic-bezier(.2,.75,.2,1),background .4s}
+.ms-card:hover{background:rgba(255,255,255,.08)}
+.ms-card.on{flex:1 1 0px;cursor:default;background:rgba(255,255,255,.06)}
+.ms-photo{flex:1;min-height:0;padding:14px 12px 4px;display:flex;align-items:center;justify-content:center}
+.ms-photo img{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 14px 22px rgba(0,0,0,.4));opacity:.72;transition:opacity .5s,transform .7s cubic-bezier(.2,.75,.2,1)}
+.ms-card:hover .ms-photo img{opacity:.95}
+.ms-card.on .ms-photo{padding:18px 22px 6px}
+.ms-card.on .ms-photo img{opacity:1}
+.ms-meta{flex:none;padding:6px 18px 18px;display:grid;gap:4px;min-height:92px;align-content:start}
+.ms-meta .year{font:800 1.5rem/1 var(--font-display);letter-spacing:-.03em;color:var(--gold-soft);text-align:center;transition:font-size .5s,text-align .5s}
+.ms-card.on .ms-meta .year{font-size:2.3rem;text-align:left}
+.ms-detail{opacity:0;max-height:0;overflow:hidden;transition:opacity .45s .2s,max-height .6s}
+.ms-card.on .ms-detail{opacity:1;max-height:150px}
+.ms-detail h3{font:700 1.08rem/1.3 var(--font-display);margin-top:2px}
+.ms-detail p{font-size:.92rem;color:var(--on-deep-muted)}
+.badges{display:block;max-width:420px;width:100%;height:auto;margin:14px auto 0}
+
+/* Programs */
+.program-list{display:grid;gap:22px;margin-top:64px}
+.program-list>h3{text-align:center}
+.program-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.program-grid .banner-fig{margin:0}
+.program-grid figcaption{flex-direction:column;align-items:flex-start}
+
+/* Payment */
+.notice{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;padding:24px 26px;border-radius:var(--radius);background:var(--warn-bg);border:1.5px solid var(--warn-line);color:var(--warn-ink)}
+.notice .ic{font-size:2rem}
+.notice h3{font:800 1.25rem/1.3 var(--font-display);margin-bottom:6px}
+.notice p+p{margin-top:6px}
+.banks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:24px}
+.bank{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:24px;min-width:0}
+.bank h3{font:700 1.15rem/1.3 var(--font-display)}
+.bank .holder{font-size:.88rem;color:var(--muted);margin:2px 0 14px}
+.acct{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.acct .cur{flex:none;width:42px;font:700 .72rem/1 var(--font-body);letter-spacing:.1em;color:var(--gold)}
+.acct .num{flex:1;min-width:0;font:600 1.12rem/1.3 var(--font-body);letter-spacing:.06em;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.copy{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font:600 .82rem var(--font-body);cursor:pointer}
+.copy:hover{border-color:var(--brand);color:var(--brand-strong)}
+.copy .ic{font-size:1rem}
+
+/* Booking */
+.booking{background:var(--surface-2)}
+.booking-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px;align-items:start}
+.pay-tiles{display:grid;gap:12px;margin:26px 0}
+.tile{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:16px 20px;background:var(--surface);border:1px solid var(--line);border-radius:14px}
+.tile span{color:var(--muted);font-size:.93rem}
+.tile b{font:800 1.2rem/1.2 var(--font-display);text-align:right;font-variant-numeric:tabular-nums}
+.form{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:30px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;box-shadow:var(--shadow)}
+.form .full{grid-column:1/-1}
+.form .req{color:var(--gold)}
+.form-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.err{color:#FF9A92;font-weight:600;font-size:.92rem;min-height:1.4em}
+.fine{font-size:.85rem;color:var(--muted)}
+
+/* Contact */
+.contact{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:20px;align-items:stretch}
+.contact-info{display:grid;gap:20px;min-width:0;align-content:start}
+.c-stage{position:relative;min-height:560px;isolation:isolate;background:radial-gradient(60% 50% at 50% 60%,rgba(78,197,220,.16),transparent 70%),radial-gradient(70% 40% at 50% 100%,rgba(253,181,21,.16),transparent 70%)}
+.c-stage img{position:absolute;left:50%;bottom:0;transform:translateX(-50%);height:96%;width:auto;max-width:100%;object-fit:contain;filter:drop-shadow(0 14px 26px rgba(0,0,0,.35));-webkit-mask-image:linear-gradient(#000 78%,transparent 99%);mask-image:linear-gradient(#000 78%,transparent 99%)}
+.c-chip{position:absolute;z-index:2;left:16px;right:16px;bottom:16px;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:16px;justify-content:center;text-align:left;background:transparent;text-shadow:0 2px 12px rgba(6,20,49,.9)}
+.c-chip .dot{flex:none;width:10px;height:10px;border-radius:50%;background:#3DDC84;box-shadow:0 0 0 4px rgba(61,220,132,.2)}
+.c-chip strong{display:block;font:700 .95rem/1.25 var(--font-display);color:#fff}
+.c-chip span{display:block;font-size:.8rem;color:var(--on-deep-muted)}
+.c-tag{position:absolute;z-index:2;top:16px;left:16px;padding:6px 12px;border-radius:999px;background:var(--brand);color:#0A1B3F;font:800 .7rem/1 var(--font-body);letter-spacing:.1em;text-transform:uppercase}
+.c-row{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;padding:18px 0;border-top:1px solid var(--line)}
+.c-row:first-of-type{border-top:0;padding-top:0}
+.c-icon{width:44px;height:44px;border-radius:12px;background:var(--surface-2);color:var(--brand);display:grid;place-items:center}
+.c-row h3{font:700 .8rem/1.2 var(--font-body);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.c-row p{font-weight:600;font-size:1.05rem}
+.c-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.agent-card{border-radius:var(--radius);padding:30px;background:linear-gradient(165deg,var(--deep),var(--deep-2));color:var(--on-deep);display:flex;flex-direction:column;gap:16px;justify-content:center}
+.agent-card h3{font:800 1.6rem/1.15 var(--font-display);letter-spacing:-.01em}
+.agent-card p{color:var(--on-deep-muted)}
+.agent-card .lic{display:grid;gap:6px;padding-top:14px;border-top:1px solid var(--deep-line);font-size:.92rem}
+
+/* Footer */
+.footer{background:var(--deep);color:var(--on-deep-muted);padding-block:56px 36px}
+.foot-grid{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(2,minmax(0,.7fr));gap:40px}
+.footer img{height:44px;width:auto;display:block;margin-bottom:14px}
+.footer h3{font:700 .78rem/1.2 var(--font-body);letter-spacing:.14em;text-transform:uppercase;color:var(--gold-soft);margin-bottom:14px}
+.footer a{display:block;color:var(--on-deep);text-decoration:none;padding:4px 0}
+.footer a:hover{text-decoration:underline}
+.footer .copy-line{margin-top:40px;padding-top:22px;border-top:1px solid var(--deep-line);font-size:.86rem;display:grid;gap:4px}
+
+/* Motion */
+.progress{position:absolute;left:0;bottom:-1px;height:3px;width:100%;transform-origin:left;transform:scaleX(var(--p,0));background:linear-gradient(90deg,var(--brand),var(--tosca));pointer-events:none}
+.main-nav a{position:relative;transition:color .2s,background .2s}
+.main-nav a::after{content:"";position:absolute;left:13px;right:13px;bottom:4px;height:2px;border-radius:2px;background:var(--brand);transform:scaleX(0);transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.main-nav a.active{color:var(--brand)}
+.main-nav a.active::after{transform:scaleX(1)}
+h2.title::after{transition:transform .8s cubic-bezier(.2,.7,.2,1) .35s}
+
+.flight{position:absolute;top:-45px;left:0;right:0;height:90px;pointer-events:none;z-index:3;overflow:hidden}
+.flight.bottom{top:auto;bottom:-45px}
+.flight svg.fl{position:absolute;inset:0;width:100%;height:100%;display:block;clip-path:inset(0 100% 0 0)}
+.flight path{fill:none;stroke:var(--brand);stroke-width:2;stroke-dasharray:7 9;stroke-linecap:round;opacity:.8;vector-effect:non-scaling-stroke}
+.flight .plane{position:absolute;left:0;top:0;width:24px;height:24px;color:var(--brand);opacity:0}
+
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes vIn{from{opacity:0;transform:translateY(44px) scale(.94)}to{opacity:1;transform:none}}
+@keyframes vFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.anim .hero-copy>*{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+.anim .hero-copy>:nth-child(2){animation-delay:.1s}
+.anim .hero-copy>:nth-child(3){animation-delay:.2s}
+.anim .hero-copy>:nth-child(4){animation-delay:.3s}
+.anim .hero-copy>:nth-child(5){animation-delay:.4s}
+.anim .trust li{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+.anim .trust li:nth-child(1){animation-delay:.6s}
+.anim .trust li:nth-child(2){animation-delay:.72s}
+.anim .trust li:nth-child(3){animation-delay:.84s}
+.anim .hero-media{animation:vFade 1s ease .05s both}
+@keyframes vFade{from{opacity:0}to{opacity:1}}
+
+.anim .section-head h2.title:not(.drawn)::after{transform:translateX(-50%) scaleX(0)}
+.anim .booking h2.title:not(.drawn)::after{transform:scaleX(0);transform-origin:left}
+.anim .rv{opacity:0;transform:translateY(34px);transition:opacity .75s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform .75s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+.anim .rv.left{transform:translateX(-46px)}
+.anim .rv.right{transform:translateX(46px)}
+.anim .rv.zoom{transform:scale(.92)}
+.anim .rv.tilt{transform:translateY(46px) rotate(var(--r,-4deg)) scale(.92)}
+.anim .rv.in{opacity:1;transform:none}
+
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);background:var(--ink);color:var(--bg);padding:12px 20px;border-radius:999px;font:600 .92rem var(--font-body);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:80;max-width:calc(100% - 32px);text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1120px){
+  .bar{gap:12px}
+  .main-nav a{padding:9px 8px;font-size:.86rem}
+}
+@media (max-width:1000px){
+  .hero-grid{grid-template-columns:minmax(0,1fr);gap:40px}
+  .search-card{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .search-card .btn{grid-column:1/-1}
+  .booking-grid,.haji,.contact{grid-template-columns:minmax(0,1fr)}
+  .c-stage{min-height:460px;max-width:520px;width:100%;margin-inline:auto}
+  .ms-stage{height:420px;gap:10px}
+  .ms-card{flex-basis:80px}
+  .ms-meta{padding-inline:6px}
+  .ms-card.on .ms-meta{padding-inline:16px}
+  .why-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+  .why-item,.why-item:first-child{border:1px solid var(--line);border-radius:16px;padding:26px 22px;background:var(--bg)}
+}
+@media (max-width:900px){
+  .menu-btn{display:inline-flex}
+  .bar>.btn{display:none}
+  .main-nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:2px;background:var(--header);border-bottom:1px solid var(--line);padding:10px max(16px,env(safe-area-inset-right,0px)) 16px max(16px,env(safe-area-inset-left,0px));margin:0}
+  .main-nav.open{display:flex}
+  .main-nav a{padding:13px 12px}
+}
+@media (max-width:720px){
+  .section{padding-block:68px}
+  .hero{padding-block:28px 130px}
+  .hero-top{padding-block:0 120px}
+  .hero-top .hero-grid{padding-top:22px}
+  .hero-top .trust{max-width:420px}
+  .trust{grid-template-columns:minmax(0,1fr);gap:16px}
+  .trust li,.trust li:first-child{flex-direction:row;align-items:center;gap:14px;padding:0;border:0}
+  .program-grid{grid-template-columns:minmax(0,1fr)}
+  .split,.banks,.form,.two-col-list{grid-template-columns:minmax(0,1fr)}
+  .search-card{grid-template-columns:minmax(0,1fr);padding:18px}
+  .ms-btn b{font-size:.92rem}
+  .ms-btn .node{width:28px;height:28px}
+  .ms-line{top:12px}
+  .ms-stage{flex-direction:column;height:auto;gap:10px}
+  .ms-card,.ms-card.on{flex:none;width:100%}
+  .ms-photo{flex:none;height:96px;padding:10px 0 0;overflow:hidden;transition:height .7s cubic-bezier(.2,.75,.2,1)}
+  .ms-photo img{height:100%}
+  .ms-card.on .ms-photo{height:calc((100vw - 32px) * .8);padding:0}
+  .ms-meta,.ms-card.on .ms-meta{min-height:0;padding:12px 16px 14px}
+  .ms-meta .year{font-size:1.3rem}
+  .ms-card.on .ms-meta .year{font-size:1.9rem}
+  .foot-grid{grid-template-columns:minmax(0,1fr)}
+  .form{padding:22px 18px}
+  .notice{grid-template-columns:minmax(0,1fr)}
+  .haji-hero{padding:28px 22px}
+  .tab{padding:12px 18px}
+  .acct{flex-wrap:wrap}
+  .why-list{grid-template-columns:minmax(0,1fr)}
+  .if-screen{border-radius:14px}
+  .yt-play .pb{width:62px;height:62px}
+  .vid-block{margin-top:64px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important}
+}
+
+/* ===== Halaman Daftar Mitra ===== */
+.y{color:var(--brand)}
+.only-mobile{display:none!important}
+.stage-pill .dot{flex:none;width:9px;height:9px;border-radius:50%;background:currentColor;animation:pulseDot 1.4s ease-in-out infinite}
+@keyframes pulseDot{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(1.5)}}
+
+.hero.mitra{padding-block:56px 170px}
+.badge-pill{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(253,181,21,.5);color:#FFE3A3;font:700 .78rem/1.3 var(--font-body);backdrop-filter:blur(6px)}
+.badge-pill .ic{color:var(--brand);font-size:1rem}
+.hero.mitra .lead b{color:#fff}
+.hero.mitra .lead b.hl{color:var(--brand)}
+.hero.mitra .lead u{text-decoration-color:var(--brand);text-decoration-thickness:2px;text-underline-offset:4px;color:#fff;font-weight:600}
+.safe-chip{display:inline-flex;align-items:center;gap:12px;margin-top:28px;padding:13px 18px;border-radius:16px;background:rgba(6,20,49,.6);border:1px solid var(--deep-line);color:var(--on-deep-muted);font-size:.92rem;backdrop-filter:blur(6px)}
+.safe-chip .ic{flex:none;font-size:1.4rem;color:#4ADE80}
+.safe-chip b{color:var(--brand)}
+
+.stage{position:relative;justify-self:center;width:100%;max-width:460px;aspect-ratio:460/560}
+.stage .glow{position:absolute;left:50%;top:50%;width:92%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:linear-gradient(45deg,rgba(253,181,21,.32),rgba(78,197,220,.26),transparent);filter:blur(30px)}
+.stage .ring{position:absolute;left:50%;top:50%;width:78%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;border:1px solid rgba(253,181,21,.35)}
+.stage img.model,.about-stage img.model{position:absolute;left:50%;bottom:0;height:100%;width:auto;max-width:none;transform:translateX(-50%);filter:drop-shadow(0 22px 30px rgba(0,0,0,.5));z-index:2}
+.fcard{position:absolute;z-index:4;width:196px;padding:14px 16px;border-radius:16px;background:linear-gradient(135deg,rgba(15,45,84,.96),rgba(7,25,48,.96));border:2px solid rgba(255,255,255,.8);box-shadow:var(--shadow);animation:floatA 5s ease-in-out infinite}
+.fcard.a{left:-30px;bottom:168px}
+.fcard.b{right:-26px;bottom:74px;animation-name:floatB;animation-duration:5.6s}
+.fcard small{display:block;font-size:.76rem;color:var(--on-deep-muted)}
+.fcard b{display:block;font:800 1.2rem/1.25 var(--font-display);margin-top:2px}
+.fcard.b b{color:var(--brand)}
+.fcard em{display:block;margin-top:4px;font-style:normal;font-size:.74rem;color:#86EFAC}
+.fcard.b em{color:var(--on-deep-muted)}
+.fc-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.fc-top .ic{color:var(--brand)}
+.tagx{padding:3px 9px;border-radius:999px;background:rgba(253,181,21,.2);color:#FFD76A;font:800 .64rem/1.2 var(--font-body);letter-spacing:.08em;text-transform:uppercase}
+.tagx.g{background:rgba(74,222,128,.18);color:#86EFAC}
+@keyframes floatA{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-8px) rotate(-1deg)}}
+@keyframes floatB{0%,100%{transform:translateY(0) rotate(2deg)}50%{transform:translateY(-8px) rotate(3deg)}}
+.stage-pill{position:absolute;z-index:5;left:50%;bottom:6px;transform:translateX(-50%);display:flex;align-items:center;gap:9px;padding:9px 20px;border-radius:999px;background:rgba(6,20,49,.92);border:1px solid rgba(253,181,21,.55);font:700 .78rem/1 var(--font-body);white-space:nowrap;box-shadow:var(--shadow)}
+.stage-pill .dot{color:#4ADE80}
+.anim .stage{animation:vIn 1s cubic-bezier(.2,.7,.2,1) .25s both}
+
+/* trust cards + about */
+.tcards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.tcard{padding:24px;border-radius:var(--radius);background:var(--surface);border:1px solid var(--line)}
+.ibox,.kit-ic{flex:none;width:50px;height:50px;border-radius:14px;background:rgba(253,181,21,.14);border:1px solid rgba(253,181,21,.42);color:var(--brand);display:grid;place-items:center}
+.ibox{margin-bottom:16px}
+.ibox .ic,.kit-ic .ic{font-size:1.5rem}
+.tcard h3{font:700 1.05rem/1.3 var(--font-display);margin-bottom:6px}
+.tcard p{font-size:.9rem;color:var(--muted)}
+.about{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px;align-items:center;margin-top:88px}
+.kicker-l{display:block;margin-bottom:12px;font:700 .78rem/1.2 var(--font-body);letter-spacing:.15em;text-transform:uppercase;color:var(--gold)}
+.about-p{margin-top:8px;color:var(--muted);max-width:56ch}
+.steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:28px}
+.step{display:block;padding:16px 18px;border-radius:16px;background:var(--surface);border:1px solid var(--line);text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s}
+.step:hover{border-color:var(--brand);transform:translateY(-3px)}
+.s-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.s-ic{width:38px;height:38px;border-radius:11px;background:rgba(253,181,21,.16);color:var(--brand);display:grid;place-items:center;font-style:normal}
+.s-top b{font:800 .72rem/1 var(--font-body);letter-spacing:.08em;color:var(--brand)}
+.step strong{display:block;font:700 .98rem/1.3 var(--font-display)}
+.step em{display:block;font-style:normal;font-size:.82rem;color:var(--brand-strong);margin:2px 0 6px}
+.step p{font-size:.82rem;line-height:1.5;color:var(--muted)}
+.dash-line{display:flex;align-items:center;gap:12px;margin-top:22px;color:var(--brand);font-size:.84rem;font-weight:600}
+.dash-line i{flex:1;border-bottom:2px dashed rgba(253,181,21,.45)}
+.about-stage{position:relative;justify-self:center;width:100%;max-width:400px;aspect-ratio:400/520}
+.career{position:absolute;z-index:4;right:0;bottom:14px;padding:12px 16px;border-radius:16px;background:rgba(11,37,69,.96);border:1px solid var(--brand);box-shadow:var(--shadow);max-width:250px}
+.career small{display:block;font:800 .66rem/1.2 var(--font-body);letter-spacing:.08em;text-transform:uppercase;color:var(--brand)}
+.career b{display:block;font:700 .9rem/1.35 var(--font-display);margin-top:3px}
+
+/* kits */
+.kits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.kit{display:flex;gap:16px;padding:22px;border-radius:var(--radius);background:var(--bg);border:1px solid var(--line);transition:border-color .2s,transform .2s,box-shadow .2s}
+.kit:hover{border-color:var(--brand);transform:translateY(-3px)}
+.kit>div{min-width:0}
+.kit h3{font:700 1.02rem/1.35 var(--font-display);margin:10px 0 4px}
+.kit p{font-size:.9rem;color:var(--muted)}
+.note-card{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:24px;padding:18px 22px;border-radius:var(--radius);background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink)}
+.note-card>.ic{flex:none;font-size:1.5rem;color:var(--brand)}
+.note-card p{flex:1 1 320px;font-size:.94rem}
+
+/* methods */
+.dark{background:linear-gradient(180deg,var(--deep),var(--deep-2))}
+.methods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.method{position:relative;display:flex;flex-direction:column;gap:14px;padding:30px 26px;border-radius:22px;background:rgba(255,255,255,.04);border:1px solid var(--line)}
+.method .m-top{display:flex;align-items:center;gap:14px}
+.method .m-top span{font:800 .74rem/1.2 var(--font-body);letter-spacing:.1em;text-transform:uppercase;color:var(--brand)}
+.method h3{font:800 1.4rem/1.2 var(--font-display)}
+.method p{color:var(--on-deep-muted);font-size:.95rem}
+.method p b{color:#fff}
+.m-ok{display:flex;align-items:center;gap:9px;margin-top:auto;padding-top:14px;border-top:1px solid var(--deep-line);font-weight:700;font-size:.9rem;color:#86EFAC}
+.method.featured{border:2px solid var(--brand);background:linear-gradient(165deg,rgba(253,181,21,.12),rgba(255,255,255,.03));box-shadow:0 0 50px -12px rgba(253,181,21,.35)}
+.ribbon{position:absolute;top:-14px;left:24px;padding:7px 14px;border-radius:999px;background:var(--brand);color:var(--on-brand);font:800 .68rem/1 var(--font-body);letter-spacing:.08em;text-transform:uppercase}
+.fine.light{color:var(--on-deep-muted)}
+
+/* calculator */
+.calc{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);border-radius:26px;overflow:hidden;border:1px solid var(--line);background:var(--surface)}
+.calc-left{padding:34px;display:grid;gap:20px;align-content:start}
+.calc-right{padding:34px;display:grid;gap:18px;align-content:start;background:linear-gradient(165deg,var(--deep),var(--deep-2))}
+.lbl{font:700 .82rem/1.3 var(--font-body);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:-6px}
+.opt{text-align:left;padding:16px;border-radius:16px;border:2px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;font-family:var(--font-body);transition:border-color .2s,background .2s}
+.opt span{display:block;font-size:.8rem;color:var(--muted)}
+.opt b{display:block;margin-top:4px;font:800 1.25rem/1.2 var(--font-display)}
+.opt small{font:500 .8rem var(--font-body);color:var(--muted)}
+.opt[aria-pressed="true"]{border-color:var(--brand);background:rgba(253,181,21,.09)}
+.lbl-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:-8px}
+.count{padding:5px 14px;border-radius:999px;background:var(--brand);color:var(--on-brand);font:800 .92rem/1.2 var(--font-body)}
+input[type=range]{width:100%;height:28px;accent-color:var(--brand);cursor:pointer}
+.scale{display:flex;justify-content:space-between;margin-top:-10px;font-size:.74rem;color:var(--muted)}
+.presets{display:flex;flex-wrap:wrap;gap:8px}
+.presets button{padding:8px 14px;border-radius:10px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--ink);font:700 .8rem var(--font-body);cursor:pointer}
+.presets button:hover{border-color:var(--brand)}
+.presets button.on{background:var(--brand);color:var(--on-brand);border-color:var(--brand)}
+.tl-note{display:flex;gap:12px;padding:16px;border-radius:14px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);font-size:.88rem}
+.tl-note .ic{flex:none;font-size:1.3rem;color:var(--brand);margin-top:2px}
+.calc-right .small{font-size:.85rem;color:var(--on-deep-muted)}
+.calc-right .big{font:800 clamp(2rem,4.4vw,3rem)/1.05 var(--font-display);letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.prog-top{display:flex;justify-content:space-between;gap:12px;font-size:.82rem;color:var(--on-deep-muted);margin-bottom:8px}
+.prog-top b{color:var(--brand)}
+.bar-track{height:10px;border-radius:999px;background:rgba(255,255,255,.12);overflow:hidden}
+.bar-track i{display:block;height:100%;width:50%;border-radius:999px;background:linear-gradient(90deg,var(--brand),#FFE08A);transition:width .5s cubic-bezier(.2,.7,.2,1)}
+.rows{display:grid;gap:0;margin:0}
+.rows div{display:flex;justify-content:space-between;gap:14px;padding:12px 0;border-bottom:1px solid var(--deep-line);font-size:.95rem}
+.rows dt{color:var(--on-deep-muted)}
+.rows dd{margin:0;font-weight:700;font-variant-numeric:tabular-nums;text-align:right}
+.rows dd.pos{color:#86EFAC}
+.status{padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.06);font-size:.9rem;color:var(--on-deep)}
+.status b{color:var(--brand)}
+.pillars-head{text-align:center;margin:72px 0 28px}
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.pillar{padding:26px;border-radius:var(--radius);background:var(--surface);border:1px solid var(--line)}
+.pillar .kit-ic{margin-bottom:16px}
+.pillar h4{margin:0 0 6px;font:700 1.15rem/1.3 var(--font-display)}
+.pillar p{font-size:.92rem;color:var(--muted)}
+.pillar p b{color:var(--ink)}
+
+/* faq */
+.wrap.narrow{max-width:860px}
+.faq{display:grid;gap:12px}
+.faq-item{border-radius:16px;border:1px solid var(--line);background:var(--bg);overflow:hidden}
+.faq-item summary{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 22px;cursor:pointer;list-style:none;font-weight:700}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary .ic{flex:none;color:var(--brand);transition:transform .25s}
+.faq-item[open] summary .ic{transform:rotate(180deg)}
+.faq-item[open]{border-color:var(--brand)}
+.faq-item p{padding:0 22px 22px;color:var(--muted)}
+
+/* floating */
+.fab{position:fixed;right:max(24px,env(safe-area-inset-right,0px));bottom:calc(24px + env(safe-area-inset-bottom,0px));z-index:45;box-shadow:0 16px 36px -12px rgba(0,0,0,.7)}
+.sticky-bar{display:none}
+
+@media (max-width:1000px){
+  .tcards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .about,.calc{grid-template-columns:minmax(0,1fr)}
+  .kits,.methods,.pillars{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stage{order:-1;max-width:400px}
+  .method.featured{grid-column:1/-1}
+}
+@media (max-width:900px){
+  .only-mobile{display:block!important}
+  .main-nav .nav-cta{margin-top:6px;text-align:center;background:var(--brand);color:var(--on-brand);font-weight:700}
+  .main-nav .nav-cta::after{display:none}
+  .menu-btn{margin-left:0}
+  .fab{display:none}
+  body{padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+  .sticky-bar{position:fixed;left:0;right:0;bottom:0;z-index:55;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));background:var(--header);border-top:1px solid var(--line)}
+  .sticky-bar small{display:block;font-size:.7rem;color:var(--muted)}
+  .sticky-bar b{font:800 .95rem/1.2 var(--font-display)}
+}
+@media (max-width:720px){
+  .hero.mitra{padding-block:28px 140px}
+  .fcard{display:none}
+  .stage{max-width:320px}
+  .stage-pill{font-size:.72rem;padding:8px 14px}
+  .tcards,.steps,.kits,.methods,.pillars,.opts{grid-template-columns:minmax(0,1fr)}
+  .calc-left,.calc-right{padding:24px 20px}
+  .about{margin-top:64px}
+}
+
+</style>
+<meta name="theme-color" content="#061431">
+<link rel="icon" href="assets/logo.webp">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="i-dot" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.5"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-plane" viewBox="0 0 24 24"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect width="13" height="13" x="9" y="9" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="m9 16 2 2 4-4"/></symbol>
+  <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/></symbol>
+  <symbol id="i-vol" viewBox="0 0 24 24"><path d="M11 5 6 9H2v6h4l5 4V5Z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></symbol>
+  <symbol id="i-mute" viewBox="0 0 24 24"><path d="M11 5 6 9H2v6h4l5 4V5Z"/><path d="m22 9-6 6"/><path d="m16 9 6 6"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+
+  <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/></symbol>
+  <symbol id="i-trend" viewBox="0 0 24 24"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></symbol>
+  <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+  <symbol id="i-briefcase" viewBox="0 0 24 24"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect width="20" height="14" x="2" y="6" rx="2"/></symbol>
+  <symbol id="i-backpack" viewBox="0 0 24 24"><path d="M4 10a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M9 6V4a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><path d="M8 21v-5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v5"/><path d="M8 10h8"/></symbol>
+  <symbol id="i-card" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="5" rx="2"/><path d="M2 10h20"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r=".5"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><path d="M4 22v-7"/></symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+  <symbol id="i-sign" viewBox="0 0 24 24"><path d="M20 19.5v.5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8.5L20 7.5V12"/><path d="M14 2v6h6"/><path d="M10.42 12.61a2.1 2.1 0 1 1 2.97 2.97L7.95 21 4 22l1.05-3.95z"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></symbol>
+  <symbol id="i-piggy" viewBox="0 0 24 24"><path d="M19 5c-1.5 0-2.8 1.4-3 2-3.5-1.5-11-.3-11 5 0 1.8 0 3 2 4.5V20h4v-2h3v2h4v-4c1-.5 1.7-1 2-2h2v-4h-2c0-1-.5-1.5-1-2V5z"/><path d="M2 9v1c0 1.1.9 2 2 2h1"/><path d="M16 11h.01"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+  <symbol id="i-checkc" viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></symbol>
+  <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></symbol>
+  <symbol id="i-rocket" viewBox="0 0 24 24"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><polygon points="6 3 20 12 6 21 6 3"/></symbol>
+  <symbol id="i-stop" viewBox="0 0 24 24"><rect width="14" height="14" x="5" y="5" rx="2"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+</svg>
+<header class="site-header" id="top-bar">
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="Samira Travel, beranda"><img src="assets/logo.webp" alt="Samira Travel, Sahabat Umrah Haji Keluarga Anda" width="300" height="70"></a>
+    <nav class="main-nav" id="nav" aria-label="Menu utama">
+      <a href="index.html">Beranda</a>
+      <a href="#keunggulan">Keunggulan</a>
+      <a href="#starter-kit">9 Starter Kit</a>
+      <a href="#cara-jualan">Cara Jualan</a>
+      <a href="#simulasi">Simulasi Komisi</a>
+      <a href="#faq">FAQ</a>
+      <a class="only-mobile nav-cta" href="#daftar">Daftar Mitra Sekarang</a>
+    </nav>
+    <a class="btn btn-primary btn-sm" href="#daftar">Daftar Mitra</a>
+    <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Buka menu"><svg class="ic" id="menu-ic"><use href="#i-menu"/></svg></button>
+  </div>
+</header>
+
+<main>
+<section class="hero mitra" id="top">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <h1>Syiar Baitullah <em>Raih Berkah</em> Bersama</h1>
+      <p class="lead">Jadi Mitra Resmi Samira Travel dengan modal sekali <b>Rp1,55 Juta</b>. <b class="hl">1 jamaah langsung balik modal</b>. Tanpa target bulanan, dilengkapi program <u>Umroh Dulu, Bayar Belakangan</u> serta bimbingan <i>Dipinterin, Diumrohin, Disuksesin</i>.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#daftar">Daftar Mitra Sekarang <svg class="ic"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-ghost" href="#simulasi">Hitung Ujroh Mitra</a>
+      </div>
+      <div class="safe-chip"><svg class="ic"><use href="#i-shield"/></svg><span>Aman: pembayaran jamaah langsung ke rekening <b>PT Samira Ali Wisata</b>.</span></div>
+    </div>
+    <div class="stage">
+      <span class="glow" aria-hidden="true"></span><span class="ring" aria-hidden="true"></span>
+      <div class="fcard a">
+        <div class="fc-top"><span class="tagx">BEP Instan</span><svg class="ic"><use href="#i-trend"/></svg></div>
+        <small>Ujroh per jamaah</small><b>Rp2 – 4 Juta+</b><em>1 pax langsung balik modal</em>
+      </div>
+      <img class="model" src="assets/mitra-ibu.webp" alt="Mitra Samira Travel mengenakan rompi resmi" width="594" height="1100">
+      <div class="fcard b">
+        <div class="fc-top"><span class="tagx g">9 Starter Kit</span><svg class="ic"><use href="#i-gift"/></svg></div>
+        <small>Modal sekali seumur hidup</small><b>Rp1,55 Juta</b><em>Jas/Gamis, Tas, Spanduk &amp; ID</em>
+      </div>
+      <div class="stage-pill"><span class="dot"></span>Kemitraan Resmi Seluruh Indonesia</div>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70C200 120 420 20 700 60C980 100 1200 30 1440 70L1440 120L0 120Z"/></svg>
+</section>
+
+<section class="section" id="keunggulan">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="kicker">Keunggulan</span>
+        <h2 class="title">Bernaung di bawah perusahaan berizin resmi</h2>
+      </div>
+      <p class="sub">Legalitas, prestasi, dan sistem pembayaran yang aman untuk mitra maupun calon jamaah.</p>
+    </div>
+    <div class="tcards">
+      <article class="tcard"><div class="ibox"><svg class="ic"><use href="#i-shield"/></svg></div><h3>Izin Resmi Kemenag RI</h3><p>PPIU SK No. 137/2020, PIHK, HIMPUH, dan komitmen 5 Pasti Umrah.</p></article>
+      <article class="tcard"><div class="ibox"><svg class="ic"><use href="#i-award"/></svg></div><h3>3 Rekor MURI Nasional</h3><p>Rekor pemberangkatan 29.171 jamaah dalam satu musim dan talbiyah massal.</p></article>
+      <article class="tcard"><div class="ibox"><svg class="ic"><use href="#i-globe"/></svg></div><h3>Guinness World Records</h3><p>Tercatat resmi pada rekor dunia acara makan malam halal luar ruangan dengan peserta terbanyak.</p></article>
+      <article class="tcard"><div class="ibox"><svg class="ic"><use href="#i-lock"/></svg></div><h3>Aman &amp; Anti-Penipuan</h3><p>Dana jamaah langsung masuk ke rekening PT Samira Ali Wisata.</p></article>
+    </div>
+
+    <div class="about">
+      <div class="about-copy">
+        <span class="kicker-l">Bukan sekadar bisnis biasa</span>
+        <h2 class="title">Jalan syiar menuju Baitullah &amp; <span class="y">penghasilan berkah</span></h2>
+        <p class="about-p">Membantu keluarga, tetangga, dan rekan kerja mewujudkan niat ke Tanah Suci sekaligus membuka pintu rezeki halal yang bisa dikerjakan dari rumah lewat ponsel Anda.</p>
+        <div class="steps">
+          <a class="step" href="#keunggulan"><span class="s-top"><i class="s-ic"><svg class="ic"><use href="#i-shield"/></svg></i><b>STEP 01</b></span><strong>Daftar &amp; Legalitas Resmi</strong><em>Modal Rp1,55 Juta sekali</em><p>Registrasi mitra resmi di bawah PT Samira Ali Wisata.</p></a>
+          <a class="step" href="#starter-kit"><span class="s-top"><i class="s-ic"><svg class="ic"><use href="#i-briefcase"/></svg></i><b>STEP 02</b></span><strong>Terima 9 Starter Kit Fisik</strong><em>Atribut lengkap dikirim</em><p>Jas/Gamis, tas, ID card, spanduk, brosur, dan MOU dikirim ke rumah.</p></a>
+          <a class="step" href="#cara-jualan"><span class="s-top"><i class="s-ic"><svg class="ic"><use href="#i-clock"/></svg></i><b>STEP 03</b></span><strong>Syiar dengan 3 Opsi Bayar</strong><em>Cash, tabung &amp; Umroh Dulu</em><p>Closing lebih mudah dengan pembiayaan syariah, cukup dari HP.</p></a>
+          <a class="step" href="#simulasi"><span class="s-top"><i class="s-ic"><svg class="ic"><use href="#i-trend"/></svg></i><b>STEP 04</b></span><strong>Balik Modal &amp; Reward</strong><em>Ujroh Rp2–4 Juta+ / pax</em><p>Peluang umrah gratis dan jenjang Tour Leader BNSP (S&amp;K berlaku).</p></a>
+        </div>
+        <div class="dash-line"><svg class="ic"><use href="#i-plane"/></svg><i></i><span>Bimbingan penuh sampai berangkat</span></div>
+      </div>
+      <div class="about-stage">
+        <img class="model" src="assets/mitra-bapak.webp" alt="Mitra Samira Travel mengenakan rompi resmi" width="743" height="1100" loading="lazy">
+        <div class="career"><small>Jalur karier mitra</small><b>Tour Leader BNSP • Uang saku s/d Rp9 Jt</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section band" id="starter-kit">
+  <div class="flight" aria-hidden="true"><svg class="fl" viewBox="0 0 1200 90" preserveAspectRatio="none"><path d="M0 62C180 8 360 96 600 48S1010 6 1200 56"/></svg><svg class="plane ic"><use href="#i-plane"/></svg></div>
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="kicker">Fasilitas lengkap paket reguler Rp1.550.000</span>
+        <h2 class="title">Modal daftar kembali dalam wujud 9 starter kit resmi</h2>
+      </div>
+      <p class="sub">Begitu mendaftar, Anda langsung dibekali atribut profesional untuk membangun kepercayaan calon jamaah di lingkungan rumah, kantor, maupun komunitas.</p>
+    </div>
+    <div class="kits">
+      <article class="kit"><i class="kit-ic"><svg class="ic"><use href="#i-briefcase"/></svg></i><div><span class="chip">#1 • Seragam Resmi</span><h3>Jas Resmi (Pria) / Gamis (Wanita)</h3><p>Seragam kebanggaan resmi mitra untuk tampil profesional dan berwibawa.</p></div></article>
+      <article class="kit"><i class="kit-ic"><svg class="ic"><use href="#i-backpack"/></svg></i><div><span class="chip">#2 • Perlengkapan Lapangan</span><h3>Tas Punggung Eksklusif Samira</h3><p>Tas operasional lapangan berkualitas untuk perlengkapan syiar Anda.</p></div></article>
+      <article class="kit"><i class="kit-ic"><svg class="ic"><use href="#i-card"/></svg></i><div><span class="chip">#3 • Identitas Resmi</span><h3>ID Card Resmi Mitra</h3><p>Kartu identitas resmi yang meningkatkan kepercayaan calon jamaah.</p></div></article>
+      <article class="kit"><i class="kit-ic"><svg class="ic"><use href="#i-tag"/></svg></i><div><span class="chip">#4 • Aksesori Mitra</span><h3>Lanyard Eksklusif Samira</h3><p>Tali ID card desain elegan berlogo Samira Travel untuk kegiatan syiar.</p></div></article>
+      <article class="kit"><i class="kit-ic"><svg class="ic"><use href="#i-flag"/></svg></i><div><span class="chip">#5 • Media Display</span><h3>Roll Banner Promosi</h3><p>Media display berdiri siap pakai untuk acara pengajian, kantor, atau rumah.</p></div></article>
+      <article class="kit"><i class="kit-ic"><svg class="ic"><use href="#i-expand"/></svg></i><div><span class="chip">#6 • Branding Lokasi</span><h3>Spanduk Promosi (3 x 1 Meter)</h3><p>Spanduk ukuran besar untuk dipasang di depan rumah atau titik strategis.</p></div></article>
+      <article class="kit"><i class="kit-ic"><svg class="ic"><use href="#i-file"/></svg></i><div><span class="chip">#7 • Materi Cetak</span><h3>Banner / Brosur Promosi (10 Pcs)</h3><p>Materi cetak ringkas berisi info paket untuk dibagikan ke kerabat.</p></div></article>
+      <article class="kit"><i class="kit-ic"><svg class="ic"><use href="#i-users"/></svg></i><div><span class="chip">#8 • Networking</span><h3>1 Box Kartu Nama Mitra</h3><p>Memudahkan calon jamaah menyimpan kontak konsultasi Anda kapan saja.</p></div></article>
+      <article class="kit"><i class="kit-ic"><svg class="ic"><use href="#i-sign"/></svg></i><div><span class="chip">#9 • Legalitas Mitra</span><h3>Dokumen Perjanjian Kerja Sama (MOU)</h3><p>Legalitas tertulis kemitraan resmi antara Anda dan perusahaan.</p></div></article>
+    </div>
+    <div class="note-card">
+      <svg class="ic"><use href="#i-info"/></svg>
+      <p><b>Catatan transparan:</b> tersedia pula opsi <b>paket digital/promo mulai Rp500.000 – Rp800.000</b> bagi Anda yang ingin fokus syiar online terlebih dahulu (mendapat ID kemitraan dan akses sistem tanpa pengiriman jas/gamis dan spanduk fisik).</p>
+      <a class="btn btn-ghost btn-sm" data-wa="Assalamualaikum Samira Travel, saya ingin tanya opsi paket digital/promo kemitraan mulai Rp500.000." href="#daftar" target="_blank" rel="noopener">Tanya admin via WA</a>
+    </div>
+  </div>
+</section>
+
+<section class="section dark" id="cara-jualan">
+  <div class="flight" aria-hidden="true"><svg class="fl" viewBox="0 0 1200 90" preserveAspectRatio="none"><path d="M0 62C180 8 360 96 600 48S1010 6 1200 56"/></svg><svg class="plane ic"><use href="#i-plane"/></svg></div>
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="kicker">Solusi anti-susah jualan untuk pemula</span>
+        <h2 class="title">Tak perlu khawatir jualan paket tunai puluhan juta</h2>
+      </div>
+      <p class="sub">Mitra Samira Travel dibekali 3 pilihan metode pembayaran resmi agar calon jamaah di sekitar Anda bisa menyesuaikan kemampuan finansialnya.</p>
+    </div>
+    <div class="methods">
+      <article class="method">
+        <div class="m-top"><i class="kit-ic"><svg class="ic"><use href="#i-wallet"/></svg></i><span>Metode 01</span></div>
+        <h3>Bayar Cash / Tunai</h3>
+        <p>Cocok untuk jamaah yang sudah memiliki dana siap pakai. Pelunasan langsung ke rekening perusahaan dengan kepastian jadwal keberangkatan dan pilihan paket lengkap.</p>
+        <div class="m-ok"><svg class="ic"><use href="#i-checkc"/></svg>Proses cepat &amp; jadwal pasti</div>
+      </article>
+      <article class="method">
+        <div class="m-top"><i class="kit-ic"><svg class="ic"><use href="#i-piggy"/></svg></i><span>Metode 02</span></div>
+        <h3>Tabungan Umrah</h3>
+        <p>Membantu calon jamaah yang ingin menabung secara bertahap dan terencana sesuai kemampuan bulanan hingga saldo mencukupi untuk jadwal keberangkatan yang dipilih.</p>
+        <div class="m-ok"><svg class="ic"><use href="#i-checkc"/></svg>Ringan &amp; terencana</div>
+      </article>
+      <article class="method featured">
+        <span class="ribbon">Senjata closing unggulan</span>
+        <div class="m-top"><i class="kit-ic"><svg class="ic"><use href="#i-clock"/></svg></i><span>Metode 03 • Pembiayaan syariah</span></div>
+        <h3>Umroh Dulu, Bayar Belakangan</h3>
+        <p>Fasilitas pembiayaan syariah resmi (akad <b>Murabahah / Ijarah Multijasa</b> sesuai <b>Fatwa DSN-MUI</b>) bermitra dengan lembaga keuangan syariah <b>berizin OJK</b>. Jamaah yang lolos verifikasi dapat berangkat lebih dulu dan mencicil sesuai akad.</p>
+        <div class="m-ok"><svg class="ic"><use href="#i-checkc"/></svg>Berizin OJK &amp; sesuai Fatwa DSN-MUI</div>
+        <p class="fine">*S&amp;K dan persetujuan lembaga pembiayaan berlaku</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="simulasi">
+  <div class="flight" aria-hidden="true"><svg class="fl" viewBox="0 0 1200 90" preserveAspectRatio="none"><path d="M0 62C180 8 360 96 600 48S1010 6 1200 56"/></svg><svg class="plane ic"><use href="#i-plane"/></svg></div>
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="kicker">Transparansi potensi penghasilan</span>
+        <h2 class="title">Simulasi komisi &amp; jenjang reward mitra</h2>
+      </div>
+      <p class="sub">Geser jumlah jamaah untuk melihat seberapa cepat modal pendaftaran <b>Rp1.550.000</b> kembali.</p>
+    </div>
+    <div class="calc">
+      <div class="calc-left">
+        <p class="lbl">1. Pilih acuan ujroh per jamaah</p>
+        <div class="opts">
+          <button class="opt" type="button" data-ujroh="2000000" aria-pressed="false"><span>Paket Standar</span><b>Rp2.000.000 <small>/ pax</small></b></button>
+          <button class="opt" type="button" data-ujroh="4000000" aria-pressed="true"><span>Paket Reguler / Signature</span><b>Rp4.000.000 <small>/ pax</small></b></button>
+        </div>
+        <div class="lbl-row"><label class="lbl" for="slider">2. Simulasi jumlah jamaah berangkat</label><output class="count" id="count-out" for="slider">5 Jamaah</output></div>
+        <input id="slider" type="range" min="1" max="35" value="5" step="1">
+        <div class="scale"><span>1 Pax</span><span>5 Pax</span><span>10 Pax</span><span>20 Pax</span><span>35 Pax</span></div>
+        <div class="presets" id="presets">
+          <button type="button" data-n="1">1 Jamaah</button><button type="button" data-n="5">5 Jamaah</button><button type="button" data-n="10">10 Jamaah</button><button type="button" data-n="20">20 Jamaah</button><button type="button" data-n="35">35 Jamaah</button>
+        </div>
+        <div class="tl-note"><svg class="ic"><use href="#i-star"/></svg><p><b>Jenjang Tour Leader (TL) BNSP:</b> mitra berprestasi berkesempatan mengikuti pembekalan sertifikasi BNSP dan mendampingi rombongan ke Tanah Suci dengan <b>uang saku hingga Rp9.000.000</b> (S&amp;K berlaku).</p></div>
+      </div>
+      <div class="calc-right">
+        <span class="badge-pill" id="c-badge"><svg class="ic"><use href="#i-sparkles"/></svg><span id="c-badge-t">Peluang Umroh Gratis (5 Pax)</span></span>
+        <div><p class="small">Estimasi total ujroh diterima</p><p class="big" id="c-total">Rp20.000.000</p></div>
+        <div class="prog">
+          <div class="prog-top"><span>Progres reward umroh gratis (target 5–10 pax)</span><b id="c-pct">50%</b></div>
+          <div class="bar-track"><i id="c-bar"></i></div>
+        </div>
+        <dl class="rows">
+          <div><dt>Modal daftar awal</dt><dd>Rp1.550.000</dd></div>
+          <div><dt>Selisih untung bersih</dt><dd class="pos" id="c-net">+Rp18.450.000</dd></div>
+        </dl>
+        <p class="status"><b>Status pencapaian:</b> <span id="c-status"></span></p>
+        <a class="btn btn-primary" id="c-wa" href="#daftar" target="_blank" rel="noopener">Amankan posisi mitra sekarang <svg class="ic"><use href="#i-arrow"/></svg></a>
+        <p class="fine light">Simulasi ini hanya ilustrasi berdasarkan acuan ujroh di samping, bukan jaminan penghasilan. Besaran ujroh dan reward mengikuti syarat dan ketentuan program.</p>
+      </div>
+    </div>
+
+    <div class="pillars-head"><h3 class="sub-title">Bimbingan penuh 3 pilar: <span class="y">Dipinterin, Diumrohin, Disuksesin</span></h3></div>
+    <div class="pillars">
+      <article class="pillar"><i class="kit-ic"><svg class="ic"><use href="#i-book"/></svg></i><h4>1. Dipinterin</h4><p>Dibekali <b>Seminar Inspirasi Umroh</b>, <b>Seminar Bisnis</b>, bank konten promosi siap unggah di WA/medsos, serta pendampingan langsung oleh mentor.</p></article>
+      <article class="pillar"><i class="kit-ic"><svg class="ic"><use href="#i-compass"/></svg></i><h4>2. Diumrohin</h4><p>Jalur <b>reward umrah gratis</b> berkelanjutan bagi mitra aktif serta kesempatan mengikuti <b>Tour Leader Boot Camp</b> bersertifikasi BNSP.</p></article>
+      <article class="pillar"><i class="kit-ic"><svg class="ic"><use href="#i-rocket"/></svg></i><h4>3. Disuksesin</h4><p>Komunitas suportif melalui <b>Kick Off TL</b> dan <b>Ngobrol Santai</b>, bekerja fleksibel dari rumah tanpa target bulanan.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section band" id="faq">
+  <div class="flight" aria-hidden="true"><svg class="fl" viewBox="0 0 1200 90" preserveAspectRatio="none"><path d="M0 62C180 8 360 96 600 48S1010 6 1200 56"/></svg><svg class="plane ic"><use href="#i-plane"/></svg></div>
+  <div class="wrap narrow">
+    <div class="section-head">
+      <div>
+        <span class="kicker">Pertanyaan yang sering diajukan</span>
+        <h2 class="title">Masih ada keraguan? Simak jawabannya</h2>
+      </div>
+    </div>
+    <div class="faq">
+      <details class="faq-item" name="faq" open><summary><span>Apakah saya harus punya pengalaman jualan atau sudah pernah umrah sebelumnya?</span><svg class="ic"><use href="#i-down"/></svg></summary><p>Tidak wajib. Sebagian besar mitra kami berasal dari latar belakang ibu rumah tangga, karyawan, guru/ASN, mahasiswa, hingga pensiunan. Anda akan dibimbing dari nol melalui program "Dipinterin, Diumrohin, Disuksesin" lengkap dengan materi promosi siap pakai.</p></details>
+      <details class="faq-item" name="faq"><summary><span>Apakah ada target penjualan bulanan atau hangus keanggotaan?</span><svg class="ic"><use href="#i-down"/></svg></summary><p>Tidak ada target bulanan yang membebani dan status kemitraan berlaku seumur hidup. Anda bebas menjalankan syiar umrah secara fleksibel dari rumah bermodalkan HP sesuai waktu luang Anda.</p></details>
+      <details class="faq-item" name="faq"><summary><span>Ke mana uang pendaftaran atau pelunasan jamaah ditransfer?</span><svg class="ic"><use href="#i-down"/></svg></summary><p>Demi keamanan penuh mitra dan jamaah, seluruh pembayaran biaya umrah wajib ditransfer langsung oleh jamaah ke rekening resmi perusahaan PT Samira Ali Wisata, bukan ke rekening pribadi mitra/agen. Mitra terbebas dari risiko pengelolaan dana jamaah.</p></details>
+      <details class="faq-item" name="faq"><summary><span>Bagaimana cara kerja program "Umroh Dulu, Bayar Belakangan"?</span><svg class="ic"><use href="#i-down"/></svg></summary><p>Samira Travel bermitra dengan lembaga keuangan syariah yang berizin dan diawasi OJK serta menggunakan akad syariah (Murabahah / Ijarah Multijasa) sesuai Fatwa DSN-MUI. Jamaah yang memenuhi syarat verifikasi lembaga pembiayaan dapat berangkat lebih dulu dan mengangsur sesuai akad.</p></details>
+      <details class="faq-item" name="faq"><summary><span>Bagaimana langkah cepat untuk mendaftar menjadi Mitra Samira Travel?</span><svg class="ic"><use href="#i-down"/></svg></summary><p>Cukup isi formulir singkat di bagian bawah halaman ini atau klik tombol WhatsApp. Tim pendamping kami akan memandu pengisian biodata, pemilihan ukuran Jas/Gamis, dan pengiriman Starter Kit fisik ke alamat domisili Anda.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="section booking" id="daftar">
+  <div class="flight" aria-hidden="true"><svg class="fl" viewBox="0 0 1200 90" preserveAspectRatio="none"><path d="M0 62C180 8 360 96 600 48S1010 6 1200 56"/></svg><svg class="plane ic"><use href="#i-plane"/></svg></div>
+  <div class="wrap booking-grid">
+    <div class="daftar-copy">
+      <span class="eyebrow" style="color:var(--gold)">Pendaftaran mitra seluruh Indonesia</span>
+      <h2 class="title" style="margin-top:14px">Siap memulai langkah syiar &amp; penghasilan berkah?</h2>
+      <p style="color:var(--muted);margin-top:16px;max-width:46ch">Isi data singkat di samping untuk langsung terhubung dengan tim pendamping resmi via WhatsApp. Starter kit fisik dapat dikirim ke seluruh wilayah Indonesia.</p>
+      <ul class="ticks" style="margin-top:26px">
+        <li><svg class="ic"><use href="#i-check"/></svg><span>Respon cepat dan panduan langkah demi langkah</span></li>
+        <li><svg class="ic"><use href="#i-check"/></svg><span>Bisa dikerjakan dari rumah lewat HP</span></li>
+        <li><svg class="ic"><use href="#i-check"/></svg><span>Gratis masuk grup bimbingan dan materi promosi</span></li>
+      </ul>
+    </div>
+    <form class="form form-card" id="mitra-form" novalidate>
+      <h3 class="full" style="font:800 1.3rem/1.3 var(--font-display)">Formulir registrasi cepat</h3>
+      <div class="field full"><label for="m-nama">Nama lengkap <span class="req">*</span></label>
+        <input id="m-nama" type="text" autocomplete="name" placeholder="Contoh: Ahmad Fauzi / Siti Aminah" required></div>
+      <div class="field full"><label for="m-kota">Kota / kabupaten domisili <span class="req">*</span></label>
+        <input id="m-kota" type="text" autocomplete="address-level2" placeholder="Contoh: Bekasi, Karawang, Palu, Surabaya" required></div>
+      <div class="field full"><label for="m-pilihan">Pilihan kemitraan</label>
+        <select id="m-pilihan">
+          <option>Paket Reguler Rp1.550.000 (Lengkap 9 Starter Kit Fisik)</option>
+          <option>Tanya Opsi Paket Digital / Promo Mulai Rp500.000</option>
+          <option>Konsultasi Kemitraan &amp; Jadwal Seminar Terdekat</option>
+        </select></div>
+      <div class="full">
+        <p class="err" id="m-err" role="alert"></p>
+        <div class="form-actions">
+          <a class="btn btn-wa" id="m-send" href="#daftar" target="_blank" rel="noopener"><svg class="ic"><use href="#i-chat"/></svg> Kirim &amp; lanjut ke WhatsApp</a>
+        </div>
+        <p class="fine" style="margin-top:14px">Data tidak disimpan di website ini. Formulir hanya menyusun pesan yang Anda kirim sendiri lewat WhatsApp. Pembayaran jamaah hanya ke rekening PT Samira Ali Wisata.</p>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <img src="assets/logo.webp" alt="Samira Travel" width="300" height="70" loading="lazy">
+        <p>Portal informasi kemitraan resmi Samira Travel.</p>
+      </div>
+      <div>
+        <h3>Jelajahi</h3>
+        <a href="index.html">Beranda &amp; paket umrah</a>
+        <a href="index.html#penghargaan">Penghargaan</a>
+        <a href="index.html#pembayaran">Rekening resmi</a>
+      </div>
+      <div>
+        <h3>Mitra</h3>
+        <a href="#starter-kit">9 Starter Kit</a>
+        <a href="#simulasi">Simulasi komisi</a>
+        <a href="#daftar">Daftar mitra</a>
+      </div>
+    </div>
+    <div class="copy-line">
+      <span>© 2026 SamiraTravel.online. All rights reserved.</span>
+      <span>Tiara Group, mitra resmi Samira Travel.</span>
+    </div>
+  </div>
+</footer>
+
+<a class="fab btn btn-wa" data-wa="Assalamualaikum Samira Travel, saya tertarik mendaftar Mitra Resmi Samira Travel." href="#daftar" target="_blank" rel="noopener" aria-label="Chat WhatsApp pendaftaran mitra"><svg class="ic"><use href="#i-chat"/></svg> Konsultasi mitra via WA</a>
+<div class="sticky-bar">
+  <div><small>Modal sekali seumur hidup</small><b>Rp1,55 Juta • 1 Pax BEP</b></div>
+  <a class="btn btn-wa btn-sm" data-wa="Assalamualaikum Samira Travel, saya tertarik mendaftar Mitra Resmi Samira Travel." href="#daftar" target="_blank" rel="noopener"><svg class="ic"><use href="#i-phone"/></svg> Daftar via WA</a>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(() => {
+  const CFG = { wa: '6288290073999' };   // nomor WhatsApp tujuan, format internasional tanpa +
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+  const waLink = t => `https://wa.me/${CFG.wa}?text=${encodeURIComponent(t)}`;
+  const rp = n => 'Rp' + Math.round(n).toLocaleString('id-ID');
+  let afterRender = () => {};
+  const toast = (() => { let t; return msg => { const el = $('#toast'); el.textContent = msg; el.classList.add('show'); clearTimeout(t); t = setTimeout(() => el.classList.remove('show'), 2400); }; })();
+
+  // Tautan WhatsApp statis
+  $$('[data-wa]').forEach(a => { a.href = waLink(a.dataset.wa); });
+
+  // Menu mobile
+  const nav = $('#nav'), mb = $('#menu-btn');
+  const setMenu = open => { nav.classList.toggle('open', open); mb.setAttribute('aria-expanded', open); mb.setAttribute('aria-label', open ? 'Tutup menu' : 'Buka menu'); $('#menu-ic use').setAttribute('href', open ? '#i-x' : '#i-menu'); };
+  mb.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
+  nav.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+
+  // Kalkulator simulasi ujroh
+  const MODAL = 1550000;
+  const calc = { ujroh: 4000000, n: 5 };
+  const slider = $('#slider');
+  function renderCalc() {
+    const total = calc.n * calc.ujroh, net = total - MODAL;
+    let badge = 'Balik Modal Instan', status = `1 jamaah pertama langsung menutup modal daftar Rp1,55 Juta (+untung ${rp(net)}).`;
+    if (calc.n >= 10) { badge = 'Kualifikasi Umroh Gratis & TL'; status = 'Kualifikasi peluang reward umroh gratis, bonus grup, dan jalur Tour Leader BNSP (S&K berlaku).'; }
+    else if (calc.n >= 5) { badge = 'Peluang Umroh Gratis (5 Pax)'; status = 'Memenuhi syarat minimal program reward 1 umroh gratis atau akumulasi ujroh maksimal (S&K berlaku).'; }
+    const pct = Math.min(100, Math.round(calc.n / 10 * 100));
+    $('#count-out').textContent = calc.n + ' Jamaah';
+    $('#c-badge-t').textContent = badge;
+    $('#c-total').textContent = rp(total);
+    $('#c-pct').textContent = pct + '%';
+    $('#c-bar').style.width = pct + '%';
+    $('#c-net').textContent = (net >= 0 ? '+' : '-') + rp(Math.abs(net));
+    $('#c-status').textContent = status;
+    $('#c-wa').href = waLink(`Assalamualaikum Samira Travel, saya sudah coba simulasi komisi ${calc.n} jamaah (estimasi ${rp(total)}) di website. Saya ingin daftar Mitra Samira Travel!`);
+    $$('.opt').forEach(b => b.setAttribute('aria-pressed', String(Number(b.dataset.ujroh) === calc.ujroh)));
+    $$('#presets button').forEach(b => b.classList.toggle('on', Number(b.dataset.n) === calc.n));
+    slider.value = calc.n;
+  }
+  slider.addEventListener('input', () => { calc.n = Number(slider.value); renderCalc(); });
+  $$('.opt').forEach(b => b.addEventListener('click', () => { calc.ujroh = Number(b.dataset.ujroh); renderCalc(); }));
+  $$('#presets button').forEach(b => b.addEventListener('click', () => { calc.n = Number(b.dataset.n); renderCalc(); }));
+  renderCalc();
+
+  // Formulir pendaftaran
+  const send = $('#m-send');
+  const msg = () => `Assalamu'alaikum, saya tertarik mendaftar Mitra Resmi Samira Travel (via website).\n\nNama: ${$('#m-nama').value.trim() || '[Isi Nama Lengkap]'}\nKota/Domisili: ${$('#m-kota').value.trim() || '[Isi Kota]'}\nPilihan: ${$('#m-pilihan').value}\n\nMohon info langkah pendaftaran selanjutnya.`;
+  const sync = () => { send.href = waLink(msg()); };
+  $('#mitra-form').addEventListener('input', () => { sync(); $('#m-err').textContent = ''; });
+  $('#mitra-form').addEventListener('submit', e => e.preventDefault());
+  send.addEventListener('click', e => {
+    if (!$('#m-nama').value.trim()) { e.preventDefault(); $('#m-err').textContent = 'Isi nama lengkap terlebih dahulu.'; $('#m-nama').focus(); return; }
+    if (!$('#m-kota').value.trim()) { e.preventDefault(); $('#m-err').textContent = 'Isi kota atau kabupaten domisili terlebih dahulu.'; $('#m-kota').focus(); return; }
+    sync();
+  });
+  sync();
+
+  // Animasi antar bagian
+  (function motion() {
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const hasIO = 'IntersectionObserver' in window;
+
+    // Garis kemajuan, parallax hero
+    const hdr = $('.site-header'), bar = document.createElement('div'); bar.className = 'progress'; hdr.appendChild(bar);
+    const hero = $('.hero'); let tick = false;
+    const onScroll = () => {
+      if (tick) return; tick = true;
+      requestAnimationFrame(() => {
+        tick = false;
+        const max = document.documentElement.scrollHeight - innerHeight;
+        bar.style.setProperty('--p', max > 0 ? Math.min(1, scrollY / max) : 0);
+        if (!reduce) hero.style.setProperty('--py', (Math.min(scrollY, 900) * 0.16) + 'px');
+      });
+    };
+    addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+    // Pesawat terbang di antara bagian
+    const flights = $$('.flight');
+    function runFlight(f) {
+      if (f._ran) return; f._ran = true;
+      const svg = $('svg.fl', f), path = $('path', f), plane = $('.plane', f);
+      const len = path.getTotalLength(), W = f.clientWidth || 1200, sx = W / 1200;
+      const D = reduce ? 1 : 2600, t0 = performance.now();
+      const step = now => {
+        const p = Math.min(1, (now - t0) / D), e = 1 - Math.pow(1 - p, 2);
+        const L = len * e, a = path.getPointAtLength(L), b = path.getPointAtLength(Math.min(len, L + 2));
+        const x = a.x * sx, ang = Math.atan2(b.y - a.y, (b.x - a.x) * sx) * 180 / Math.PI;
+        svg.style.clipPath = `inset(0 ${((1 - x / W) * 100).toFixed(2)}% 0 0)`;
+        plane.style.transform = `translate(${x - 12}px,${a.y - 12}px) rotate(${ang + 45}deg)`;
+        plane.style.opacity = p < 0.9 ? 1 : Math.max(0, (1 - p) / 0.1);
+        if (p < 1) requestAnimationFrame(step); else svg.style.clipPath = 'none';
+      };
+      requestAnimationFrame(step);
+    }
+    if (!hasIO || reduce) { flights.forEach(runFlight); return; }
+
+    // Penanda menu aktif
+    const links = new Map($$('.main-nav a').map(a => [a.getAttribute('href').slice(1), a]));
+    const spy = new IntersectionObserver(es => es.forEach(e => {
+      if (!e.isIntersecting) return;
+      links.forEach(a => a.classList.remove('active'));
+      const a = links.get(e.target.id); if (a) a.classList.add('active');
+    }), { rootMargin: '-45% 0px -50% 0px' });
+    links.forEach((a, id) => { const el = document.getElementById(id); if (el) spy.observe(el); });
+
+    const fio = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { runFlight(e.target); fio.unobserve(e.target); } }), { threshold: 0.5 });
+    flights.forEach(f => fio.observe(f));
+
+    // Muncul saat digulir
+    document.documentElement.classList.add('anim');
+    const CLS = ['rv', 'in', 'left', 'right', 'zoom', 'tilt'];
+    const io = new IntersectionObserver(es => es.forEach(e => {
+      if (!e.isIntersecting) return;
+      const el = e.target; io.unobserve(el);
+      el.classList.add('in');
+      if (el.matches('h2.title')) el.classList.add('drawn');
+      const d = parseFloat(el.style.getPropertyValue('--d')) || 0;
+      setTimeout(() => el.classList.remove(...CLS), (d + 0.9) * 1000 + 100);
+    }), { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+    const prep = (el, kind, i) => {
+      if (el.classList.contains('rv')) return;
+      el.classList.add('rv'); if (kind) el.classList.add(kind);
+      el.style.setProperty('--d', ((i % 4) * 0.1).toFixed(2) + 's');
+      io.observe(el);
+    };
+    const each = (sel, kind, fn) => $$(sel).forEach((el, i) => { prep(el, kind, i); if (fn) fn(el, i); });
+
+    $$('.section-head').forEach(h => {
+      [$('.kicker', h), $('h2.title', h), $('p.sub', h)].filter(Boolean).forEach((el, i) => { prep(el, '', 0); el.style.setProperty('--d', (i * 0.09).toFixed(2) + 's'); });
+    });
+    each('.tcard', '');
+    each('.about-copy', 'left');
+    each('.about-stage', 'right');
+    each('.step', '');
+    each('.kit', '');
+    each('.note-card', 'zoom');
+    each('.method', '');
+    each('.calc', 'zoom');
+    each('.pillars-head', '');
+    each('.pillar', '');
+    each('.faq-item', '');
+    each('.daftar-copy', 'left');
+    each('.form-card', 'right');
+    each('.foot-grid>*', '');
+  })();
+})();
+</script>
+</body>
+</html>
