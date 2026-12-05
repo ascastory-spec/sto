@@ -502,6 +502,15 @@ h2.title::after{transition:transform .8s cubic-bezier(.2,.7,.2,1) .35s}
 @media (prefers-reduced-motion:no-preference){.wa-float{animation:waPulse 2.8s ease-out 1.2s infinite}}
 @keyframes waPulse{0%{box-shadow:0 14px 34px -10px rgba(0,0,0,.7),0 0 0 0 rgba(37,211,102,.5)}70%,100%{box-shadow:0 14px 34px -10px rgba(0,0,0,.7),0 0 0 16px rgba(37,211,102,0)}}
 @media (max-width:640px){.wa-float{height:56px;width:56px;padding:0;justify-content:center}.wa-float span{display:none}}
+
+.art ol{list-style:none;counter-reset:st;display:grid;gap:16px;padding:0}
+.art ol li{counter-increment:st;position:relative;padding-left:48px}
+.art ol li::before{content:counter(st);position:absolute;left:0;top:.1em;width:32px;height:32px;border-radius:50%;background:var(--brand);color:#061431;font-weight:800;display:grid;place-items:center;font-size:.95rem}
+.art-list{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));margin-top:28px}
+.art-list .more-card{height:100%;align-content:start}
+.art-list .more-card em{font-style:normal;color:var(--gold-soft);font-size:.8rem;font-weight:700;letter-spacing:.04em}
+.more .more-grid{display:grid;gap:12px}
+.more-card,.more-card:hover{text-decoration:none}
 </style>
 <meta name="theme-color" content="#061431">
 <link rel="icon" href="assets/logo.webp">
@@ -562,7 +571,7 @@ h2.title::after{transition:transform .8s cubic-bezier(.2,.7,.2,1) .35s}
     <nav class="main-nav" id="nav" aria-label="Menu utama">
       <a href="index.html">Beranda</a>
       <a href="index.html#paket">Paket</a>
-      <a href="panduan-umrah.html" aria-current="page">Panduan Umrah</a>
+      <a href="artikel.html" aria-current="page">Artikel</a>
       <a href="index.html#kontak">Kontak</a>
       <a href="mitra.html">Daftar Mitra</a>
     </nav>
@@ -573,7 +582,7 @@ h2.title::after{transition:transform .8s cubic-bezier(.2,.7,.2,1) .35s}
 <main>
   <header class="art-hero">
     <div class="wrap">
-      <p class="crumb"><a href="index.html">Beranda</a> / <a href="panduan-umrah.html">Panduan Umrah</a> / Umrah Reguler vs Haji Khusus</p>
+      <p class="crumb"><a href="index.html">Beranda</a> / <a href="artikel.html">Artikel</a> / Umrah Reguler vs Haji Khusus</p>
       <h1>Umrah Reguler vs Haji Khusus: Apa Bedanya dan Mana yang Cocok untuk Anda?</h1>
       <p class="lead">Dua ibadah yang sama-sama berangkat ke Tanah Suci, tetapi waktunya, antreannya, dan biayanya sangat berbeda. Ini perbandingan yang jelas untuk membantu Anda memutuskan.</p>
       <div class="art-meta"><span>Diperbarui 4 Desember 2026</span><span>Bacaan 5 menit</span><span>Oleh Tim Samira Travel</span></div>
@@ -648,10 +657,7 @@ h2.title::after{transition:transform .8s cubic-bezier(.2,.7,.2,1) .35s}
         <a class="btn btn-ghost" href="index.html#paket">Lihat paket umrah dan haji khusus</a>
       </div>
     </section>
-    <section class="more">
-      <h2>Baca juga</h2>
-      <a class="more-card" href="panduan-umrah.html"><b>Panduan Umrah untuk Pemula: Dokumen, Vaksin, Biaya</b><span>Daftar persiapan lengkap sebelum berangkat.</span></a>
-    </section>
+    <section class="more"><h2>Baca juga</h2><div class="more-grid"><a class="more-card" href="tata-cara-umrah.html"><b>Tata Cara Umrah Step by Step</b><span>Urutan ibadah dari ihram, tawaf, sa'i, sampai tahallul.</span></a><a class="more-card" href="cek-biro-umrah-resmi.html"><b>Cara Cek Biro Umrah Resmi dan Hindari Penipuan</b><span>Langkah memastikan biro berizin sebelum Anda menyetor uang.</span></a><a class="more-card" href="waktu-terbaik-umrah.html"><b>Kapan Waktu Terbaik Umrah? Musim, Cuaca, Harga</b><span>Bandingkan cuaca, keramaian, dan biaya di tiap bulan.</span></a></div></section>
     <section class="refs">
       <h2>Rujukan</h2>
       <ul>
@@ -674,6 +680,7 @@ h2.title::after{transition:transform .8s cubic-bezier(.2,.7,.2,1) .35s}
         <a href="index.html#paket">Paket Umroh Reguler</a>
         <a href="index.html#penghargaan">Penghargaan</a>
         <a href="index.html#pembayaran">Rekening resmi</a>
+        <a href="artikel.html">Artikel</a>
       </div>
       <div>
         <h3>Hubungi</h3>
