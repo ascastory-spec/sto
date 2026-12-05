@@ -820,6 +820,10 @@ h2.title::after{transition:transform .8s cubic-bezier(.2,.7,.2,1) .35s}
         <input id="b-jumlah" name="jumlah" type="number" min="1" max="50" value="1" inputmode="numeric"></div>
       <div class="field"><label for="b-waktu">Rencana berangkat</label>
         <input id="b-waktu" name="waktu" type="text" placeholder="Contoh: Desember 2026"></div>
+      <div class="field"><label for="b-mitra">Mitra</label>
+        <input id="b-mitra" name="mitra" type="text" autocomplete="off" placeholder="Nama yang merekomendasikan Anda"></div>
+      <div class="field"><label for="b-leader">Leader Syiar</label>
+        <input id="b-leader" name="leader" type="text" autocomplete="off" placeholder="Nama yang mengajak menjadi mitra"></div>
       <div class="field full"><label for="b-catatan">Catatan</label>
         <textarea id="b-catatan" name="catatan" placeholder="Pertanyaan atau permintaan khusus, misalnya jamaah lansia atau kursi roda"></textarea></div>
       <div class="full">
@@ -1062,6 +1066,8 @@ h2.title::after{transition:transform .8s cubic-bezier(.2,.7,.2,1) .35s}
       `Paket: ${label()}`,
       `Jumlah jamaah: ${val('b-jumlah') || '1'}`,
       `Rencana berangkat: ${val('b-waktu') || '-'}`,
+      `Mitra (yang merekomendasikan): ${val('b-mitra') || '-'}`,
+      `Leader Syiar (yang mengajak menjadi mitra): ${val('b-leader') || '-'}`,
       `Catatan: ${val('b-catatan') || '-'}`
     ].join('\n');
   }
