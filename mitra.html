@@ -451,6 +451,13 @@ h2.title::after{transition:transform .8s cubic-bezier(.2,.7,.2,1) .35s}
   *{transition:none!important}
 }
 
+.wa-float{text-decoration:none;position:fixed;z-index:60;right:max(18px,env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));display:inline-flex;align-items:center;gap:10px;height:54px;padding:0 20px 0 16px;border-radius:999px;background:var(--wa);color:#fff;font-weight:700;font-size:.95rem;box-shadow:0 14px 34px -10px rgba(0,0,0,.7),0 0 0 0 rgba(37,211,102,.5);transition:transform .25s,filter .25s}
+.wa-float:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.wa-float .ic{width:26px;height:26px}
+@media (prefers-reduced-motion:no-preference){.wa-float{animation:waPulse 2.8s ease-out 1.2s infinite}}
+@keyframes waPulse{0%{box-shadow:0 14px 34px -10px rgba(0,0,0,.7),0 0 0 0 rgba(37,211,102,.5)}70%,100%{box-shadow:0 14px 34px -10px rgba(0,0,0,.7),0 0 0 16px rgba(37,211,102,0)}}
+@media (max-width:640px){.wa-float{height:56px;width:56px;padding:0;justify-content:center}.wa-float span{display:none}}
+
 /* ===== Halaman Daftar Mitra ===== */
 .y{color:var(--brand)}
 .only-mobile{display:none!important}
@@ -626,6 +633,8 @@ input[type=range]{width:100%;height:28px;accent-color:var(--brand);cursor:pointe
   .about{margin-top:64px}
 }
 
+
+@media (max-width:720px){.wa-float{bottom:calc(88px + env(safe-area-inset-bottom,0px))}}
 </style>
 <meta name="theme-color" content="#061431">
 <link rel="icon" href="assets/logo.webp">
@@ -917,6 +926,8 @@ input[type=range]{width:100%;height:28px;accent-color:var(--brand);cursor:pointe
         <input id="m-nama" type="text" autocomplete="name" placeholder="Contoh: Ahmad Fauzi / Siti Aminah" required></div>
       <div class="field full"><label for="m-kota">Kota / kabupaten domisili <span class="req">*</span></label>
         <input id="m-kota" type="text" autocomplete="address-level2" placeholder="Contoh: Bekasi, Karawang, Palu, Surabaya" required></div>
+      <div class="field full"><label for="m-leader">Leader Syiar</label>
+        <input id="m-leader" type="text" autocomplete="off" placeholder="Nama yang mengajak Anda menjadi mitra"></div>
       <div class="field full"><label for="m-pilihan">Pilihan kemitraan</label>
         <select id="m-pilihan">
           <option>Paket Reguler Rp1.550.000 (Lengkap 9 Starter Kit Fisik)</option>
@@ -963,7 +974,7 @@ input[type=range]{width:100%;height:28px;accent-color:var(--brand);cursor:pointe
   </div>
 </footer>
 
-<a class="fab btn btn-wa" data-wa="Assalamualaikum Samira Travel, saya tertarik mendaftar Mitra Resmi Samira Travel." href="#daftar" target="_blank" rel="noopener" aria-label="Chat WhatsApp pendaftaran mitra"><svg class="ic"><use href="#i-chat"/></svg> Konsultasi mitra via WA</a>
+<a class="wa-float" data-wa="Assalamualaikum Samira Travel, saya tertarik mendaftar Mitra Resmi Samira Travel." href="#" target="_blank" rel="noopener" aria-label="Chat WhatsApp pendaftaran mitra"><svg class="ic"><use href="#i-chat"/></svg><span>Konsultasi mitra via WhatsApp</span></a>
 <div class="sticky-bar">
   <div><small>Modal sekali seumur hidup</small><b>Rp1,55 Juta • 1 Pax BEP</b></div>
   <a class="btn btn-wa btn-sm" data-wa="Assalamualaikum Samira Travel, saya tertarik mendaftar Mitra Resmi Samira Travel." href="#daftar" target="_blank" rel="noopener"><svg class="ic"><use href="#i-phone"/></svg> Daftar via WA</a>
@@ -1018,7 +1029,7 @@ input[type=range]{width:100%;height:28px;accent-color:var(--brand);cursor:pointe
 
   // Formulir pendaftaran
   const send = $('#m-send');
-  const msg = () => `Assalamu'alaikum, saya tertarik mendaftar Mitra Resmi Samira Travel (via website).\n\nNama: ${$('#m-nama').value.trim() || '[Isi Nama Lengkap]'}\nKota/Domisili: ${$('#m-kota').value.trim() || '[Isi Kota]'}\nPilihan: ${$('#m-pilihan').value}\n\nMohon info langkah pendaftaran selanjutnya.`;
+  const msg = () => `Assalamu'alaikum, saya tertarik mendaftar Mitra Resmi Samira Travel (via website).\n\nNama: ${$('#m-nama').value.trim() || '[Isi Nama Lengkap]'}\nKota/Domisili: ${$('#m-kota').value.trim() || '[Isi Kota]'}\nPilihan: ${$('#m-pilihan').value}\nLeader Syiar (yang mengajak): ${$('#m-leader').value.trim() || '-'}\n\nMohon info langkah pendaftaran selanjutnya.`;
   const sync = () => { send.href = waLink(msg()); };
   $('#mitra-form').addEventListener('input', () => { sync(); $('#m-err').textContent = ''; });
   $('#mitra-form').addEventListener('submit', e => e.preventDefault());
