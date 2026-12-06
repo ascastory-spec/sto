@@ -465,6 +465,21 @@ h2.title::after{transition:transform .8s cubic-bezier(.2,.7,.2,1) .35s}
 .flyer-note{font-size:.88rem;color:var(--muted);margin-bottom:20px}
 .flyer-cta{display:flex;flex-wrap:wrap;gap:12px}
 @media (max-width:760px){.flyer-wrap{grid-template-columns:1fr}.flyer-img{max-width:440px;margin-inline:auto}}
+.rate-block{margin-top:44px}
+.rate-block h3{font-size:clamp(1.2rem,2.2vw,1.6rem);margin-bottom:8px}
+.rate-sub{color:var(--muted);margin-bottom:22px}
+.rate-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-bottom:18px}
+.rate-card{border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:var(--radius);background:var(--surface);padding:20px 18px}
+.rate-card h4{font-size:1.15rem;margin-bottom:14px;color:var(--accent)}
+.rate-prices{display:grid;gap:8px;margin:0 0 16px}
+.rate-prices div{display:flex;justify-content:space-between;gap:10px;padding-bottom:8px;border-bottom:1px dashed var(--line)}
+.rate-prices dt{color:var(--muted);font-size:.88rem}
+.rate-prices dd{margin:0;font-weight:700;font-variant-numeric:tabular-nums;font-size:.95rem}
+.rate-hotels{display:grid;gap:12px}
+.rate-hotels h5{font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 4px}
+.rate-hotels ul{list-style:none;padding:0;margin:0;display:grid;gap:2px;font-size:.88rem}
+@media (max-width:1100px){.rate-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.rate-grid{grid-template-columns:1fr}}
 
 
 /* Halaman artikel */
