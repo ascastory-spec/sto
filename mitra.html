@@ -458,6 +458,15 @@ h2.title::after{transition:transform .8s cubic-bezier(.2,.7,.2,1) .35s}
 @keyframes waPulse{0%{box-shadow:0 14px 34px -10px rgba(0,0,0,.7),0 0 0 0 rgba(37,211,102,.5)}70%,100%{box-shadow:0 14px 34px -10px rgba(0,0,0,.7),0 0 0 16px rgba(37,211,102,0)}}
 @media (max-width:640px){.wa-float{height:56px;width:56px;padding:0;justify-content:center}.wa-float span{display:none}}
 @media (max-width:380px){.brand img{width:118px;height:auto}.bar>.btn{padding:8px 11px;font-size:.8rem}}
+.flyer-wrap{display:grid;grid-template-columns:minmax(0,400px) 1fr;gap:clamp(24px,4vw,48px);align-items:center;margin-top:40px}
+.flyer-img{display:block;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:var(--surface);box-shadow:0 24px 48px -28px rgba(0,0,0,.6);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.flyer-img:hover{transform:translateY(-3px)}
+.flyer-img img{display:block;width:100%;height:auto}
+.flyer-info h3{font-family:var(--font-display,inherit);font-size:clamp(1.3rem,2.4vw,1.8rem);margin-bottom:14px}
+.flyer-info .ticks{margin-bottom:16px}
+.flyer-note{font-size:.88rem;color:var(--muted);margin-bottom:20px}
+.flyer-cta{display:flex;flex-wrap:wrap;gap:12px}
+@media (max-width:760px){.flyer-wrap{grid-template-columns:1fr}.flyer-img{max-width:440px;margin-inline:auto}}
 
 /* ===== Halaman Daftar Mitra ===== */
 .y{color:var(--brand)}
