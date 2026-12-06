@@ -407,8 +407,8 @@ h2.title::after{transition:transform .8s cubic-bezier(.2,.7,.2,1) .35s}
   .why-item,.why-item:first-child{border:1px solid var(--line);border-radius:16px;padding:26px 22px;background:var(--bg)}
 }
 @media (max-width:900px){
-  .menu-btn{display:inline-flex}
-  .bar>.btn{display:none}
+  .menu-btn{display:inline-flex;margin-left:0}
+  .bar>.btn{margin-left:auto;padding:9px 14px;font-size:.85rem;min-height:40px}
   .main-nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:2px;background:var(--header);border-bottom:1px solid var(--line);padding:10px max(16px,env(safe-area-inset-right,0px)) 16px max(16px,env(safe-area-inset-left,0px));margin:0}
   .main-nav.open{display:flex}
   .main-nav a{padding:13px 12px}
@@ -457,6 +457,7 @@ h2.title::after{transition:transform .8s cubic-bezier(.2,.7,.2,1) .35s}
 @media (prefers-reduced-motion:no-preference){.wa-float{animation:waPulse 2.8s ease-out 1.2s infinite}}
 @keyframes waPulse{0%{box-shadow:0 14px 34px -10px rgba(0,0,0,.7),0 0 0 0 rgba(37,211,102,.5)}70%,100%{box-shadow:0 14px 34px -10px rgba(0,0,0,.7),0 0 0 16px rgba(37,211,102,0)}}
 @media (max-width:640px){.wa-float{height:56px;width:56px;padding:0;justify-content:center}.wa-float span{display:none}}
+@media (max-width:380px){.brand img{width:118px;height:auto}.bar>.btn{padding:8px 11px;font-size:.8rem}}
 
 /* ===== Halaman Daftar Mitra ===== */
 .y{color:var(--brand)}

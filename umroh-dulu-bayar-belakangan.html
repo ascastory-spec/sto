@@ -405,8 +405,8 @@ h2.title::after{transition:transform .8s cubic-bezier(.2,.7,.2,1) .35s}
   .why-item,.why-item:first-child{border:1px solid var(--line);border-radius:16px;padding:26px 22px;background:var(--bg)}
 }
 @media (max-width:900px){
-  .menu-btn{display:inline-flex}
-  .bar>.btn{display:none}
+  .menu-btn{display:inline-flex;margin-left:0}
+  .bar>.btn{margin-left:auto;padding:9px 14px;font-size:.85rem;min-height:40px}
   .main-nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:2px;background:var(--header);border-bottom:1px solid var(--line);padding:10px max(16px,env(safe-area-inset-right,0px)) 16px max(16px,env(safe-area-inset-left,0px));margin:0}
   .main-nav.open{display:flex}
   .main-nav a{padding:13px 12px}
@@ -516,6 +516,7 @@ h2.title::after{transition:transform .8s cubic-bezier(.2,.7,.2,1) .35s}
 .art-list .more-card em{font-style:normal;color:var(--gold-soft);font-size:.8rem;font-weight:700;letter-spacing:.04em}
 .more .more-grid{display:grid;gap:12px}
 .more-card,.more-card:hover{text-decoration:none}
+@media (max-width:380px){.brand img{width:118px;height:auto}.bar>.btn{padding:8px 11px;font-size:.8rem}}
 </style>
 <meta name="theme-color" content="#061431">
 <link rel="icon" href="assets/logo.webp">
