@@ -532,7 +532,7 @@ h2.title::after{transition:transform .8s cubic-bezier(.2,.7,.2,1) .35s}
 <main>
 <section class="hero hero-top" id="beranda">
   <div class="hero-media">
-    <video id="hero-video" src="assets/hero.mp4" poster="assets/hero-poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Sepasang jamaah berjalan di Masjidil Haram dengan latar Ka'bah dan menara jam Makkah, ditutup logo Samira Travel Online"></video>
+    <video id="hero-video" data-src="assets/hero.mp4" poster="assets/hero-poster.jpg" autoplay muted loop playsinline preload="none" aria-label="Sepasang jamaah berjalan di Masjidil Haram dengan latar Ka'bah dan menara jam Makkah, ditutup logo Samira Travel Online"></video>
     <button class="sound" id="sound" type="button" aria-label="Nyalakan suara video"><svg class="ic" id="sound-ic"><use href="#i-mute"/></svg></button>
   </div>
   <div class="wrap hero-grid">
@@ -680,10 +680,95 @@ h2.title::after{transition:transform .8s cubic-bezier(.2,.7,.2,1) .35s}
     <!-- UMROH REGULER -->
     <div id="umroh-reguler" role="tabpanel" aria-labelledby="tab-umroh">
       <div class="results-bar" aria-live="polite">
-        <p id="result-count"></p>
+        <p id="result-count">Menampilkan <strong>6</strong> dari 6 paket Umroh Akhir Tahun</p>
         <button class="link-btn" id="reset" type="button" hidden>Tampilkan semua paket</button>
       </div>
-      <div class="cards" id="cards"></div>
+      <div class="cards" id="cards">
+      <article class="pkg">
+        <div>
+          <p class="pkg-route"><span>Jakarta</span><svg class="ic"><use href="#i-plane"/></svg><span class="to">Jeddah</span></p>
+          <p class="pkg-days">9<small>hari</small></p>
+          <div class="chips"><span class="chip">Umroh Akhir Tahun</span></div>
+        </div>
+        <div class="pkg-bottom">
+          <p class="price"><b>Rp 34.976.000</b><span>/ pax</span></p>
+          <div class="pkg-actions">
+            <a class="btn btn-primary btn-sm" href="#booking" data-book="jkt-9">Booking paket ini</a>
+            <a class="btn btn-ghost btn-sm" target="_blank" rel="noopener" href="https://wa.me/628996078799?text=Assalamualaikum%20Samira%20Travel%2C%20saya%20ingin%20tanya%20paket%20Umroh%20Jakarta%E2%80%93Jeddah%209%20hari%20(Rp%2034.976.000%2Fpax).">Tanya</a>
+          </div>
+        </div>
+      </article>
+      <article class="pkg">
+        <div>
+          <p class="pkg-route"><span>Jakarta</span><svg class="ic"><use href="#i-plane"/></svg><span class="to">Jeddah</span></p>
+          <p class="pkg-days">10<small>hari</small></p>
+          <div class="chips"><span class="chip">Umroh Akhir Tahun</span></div>
+        </div>
+        <div class="pkg-bottom">
+          <p class="price"><b>Rp 35.000.000</b><span>/ pax</span></p>
+          <div class="pkg-actions">
+            <a class="btn btn-primary btn-sm" href="#booking" data-book="jkt-10">Booking paket ini</a>
+            <a class="btn btn-ghost btn-sm" target="_blank" rel="noopener" href="https://wa.me/628996078799?text=Assalamualaikum%20Samira%20Travel%2C%20saya%20ingin%20tanya%20paket%20Umroh%20Jakarta%E2%80%93Jeddah%2010%20hari%20(Rp%2035.000.000%2Fpax).">Tanya</a>
+          </div>
+        </div>
+      </article>
+      <article class="pkg">
+        <div>
+          <p class="pkg-route"><span>Jakarta</span><svg class="ic"><use href="#i-plane"/></svg><span class="to">Jeddah</span></p>
+          <p class="pkg-days">11<small>hari</small></p>
+          <div class="chips"><span class="chip">Umroh Akhir Tahun</span></div>
+        </div>
+        <div class="pkg-bottom">
+          <p class="price"><b>Rp 36.000.000</b><span>/ pax</span></p>
+          <div class="pkg-actions">
+            <a class="btn btn-primary btn-sm" href="#booking" data-book="jkt-11">Booking paket ini</a>
+            <a class="btn btn-ghost btn-sm" target="_blank" rel="noopener" href="https://wa.me/628996078799?text=Assalamualaikum%20Samira%20Travel%2C%20saya%20ingin%20tanya%20paket%20Umroh%20Jakarta%E2%80%93Jeddah%2011%20hari%20(Rp%2036.000.000%2Fpax).">Tanya</a>
+          </div>
+        </div>
+      </article>
+      <article class="pkg">
+        <div>
+          <p class="pkg-route"><span>Jakarta</span><svg class="ic"><use href="#i-plane"/></svg><span class="to">Jeddah</span></p>
+          <p class="pkg-days">12<small>hari</small></p>
+          <div class="chips"><span class="chip">Umroh Akhir Tahun</span></div>
+        </div>
+        <div class="pkg-bottom">
+          <p class="price"><b>Rp 37.000.000</b><span>/ pax</span></p>
+          <div class="pkg-actions">
+            <a class="btn btn-primary btn-sm" href="#booking" data-book="jkt-12">Booking paket ini</a>
+            <a class="btn btn-ghost btn-sm" target="_blank" rel="noopener" href="https://wa.me/628996078799?text=Assalamualaikum%20Samira%20Travel%2C%20saya%20ingin%20tanya%20paket%20Umroh%20Jakarta%E2%80%93Jeddah%2012%20hari%20(Rp%2037.000.000%2Fpax).">Tanya</a>
+          </div>
+        </div>
+      </article>
+      <article class="pkg">
+        <div>
+          <p class="pkg-route"><span>Makassar</span><svg class="ic"><use href="#i-plane"/></svg><span class="to">Jeddah</span></p>
+          <p class="pkg-days">12<small>hari</small></p>
+          <div class="chips"><span class="chip">Umroh Akhir Tahun</span><span class="chip">Lion Air</span></div>
+        </div>
+        <div class="pkg-bottom">
+          <p class="price"><b>Rp 41.000.000</b><span>/ pax</span></p>
+          <div class="pkg-actions">
+            <a class="btn btn-primary btn-sm" href="#booking" data-book="mks-12">Booking paket ini</a>
+            <a class="btn btn-ghost btn-sm" target="_blank" rel="noopener" href="https://wa.me/628996078799?text=Assalamualaikum%20Samira%20Travel%2C%20saya%20ingin%20tanya%20paket%20Umroh%20Makassar%E2%80%93Jeddah%2012%20hari%20(Rp%2041.000.000%2Fpax).">Tanya</a>
+          </div>
+        </div>
+      </article>
+      <article class="pkg">
+        <div>
+          <p class="pkg-route"><span>Lombok</span><svg class="ic"><use href="#i-plane"/></svg><span class="to">Jeddah</span></p>
+          <p class="pkg-days">13<small>hari</small></p>
+          <div class="chips"><span class="chip">Umroh Akhir Tahun</span><span class="chip">Via Denpasar</span></div>
+        </div>
+        <div class="pkg-bottom">
+          <p class="price"><b>Rp 44.000.000</b><span>/ pax</span></p>
+          <div class="pkg-actions">
+            <a class="btn btn-primary btn-sm" href="#booking" data-book="lop-13">Booking paket ini</a>
+            <a class="btn btn-ghost btn-sm" target="_blank" rel="noopener" href="https://wa.me/628996078799?text=Assalamualaikum%20Samira%20Travel%2C%20saya%20ingin%20tanya%20paket%20Umroh%20Lombok%E2%80%93Jeddah%2013%20hari%20(Rp%2044.000.000%2Fpax).">Tanya</a>
+          </div>
+        </div>
+      </article>
+    </div>
 
       <div class="flyer-wrap">
         <a class="flyer-img" href="assets/flyer-akhir-tahun.webp" target="_blank" rel="noopener" aria-label="Buka flyer Umroh Akhir Tahun ukuran penuh">
@@ -1065,6 +1150,14 @@ h2.title::after{transition:transform .8s cubic-bezier(.2,.7,.2,1) .35s}
 
   // Video hero
   const v = $('#hero-video'), sb = $('#sound');
+  // Video 4,4 MB dimuat setelah halaman selesai (tidak bersaing dengan konten utama); mode Hemat Data hanya memuat saat diputar
+  const heroSrc = () => { if (!v.getAttribute('src')) v.src = v.dataset.src; };
+  const saveData = navigator.connection && navigator.connection.saveData;
+  if (saveData) { v.removeAttribute('autoplay'); v.controls = true; v.preload = 'none'; heroSrc(); }
+  else {
+    const startHero = () => { v.preload = 'auto'; heroSrc(); const pr = v.play(); if (pr && pr.catch) pr.catch(() => {}); };
+    if (document.readyState === 'complete') startHero(); else addEventListener('load', startHero, { once: true });
+  }
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) { v.removeAttribute('autoplay'); v.pause(); v.controls = true; sb.hidden = true; }
   sb.addEventListener('click', () => {
     v.muted = !v.muted;
